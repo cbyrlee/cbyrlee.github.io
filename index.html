@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Built by AI. Felt by Humans.</title>
+  <title>Christopher Unbroken — Built by AI. Felt by Humans.</title>
+  <meta name="description" content="AI music with a soul. Christopher Unbroken teaches you how to put real human emotion into AI music — reviews, guides, coaching, and a podcast that talks about your song." />
+  <meta property="og:title" content="Christopher Unbroken — Built by AI. Felt by Humans." />
+  <meta property="og:description" content="AI music with a soul. The human has to come first. Always." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cbyrlee.github.io" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Christopher Unbroken — Built by AI. Felt by Humans." />
+  <meta name="twitter:description" content="AI music with a soul. The human has to come first. Always." />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -86,7 +94,7 @@
       list-style: none;
     }
 
-    .nav-links span {
+    .nav-links a {
       color: var(--muted);
       text-decoration: none;
       font-size: 11px;
@@ -96,7 +104,63 @@
       cursor: pointer;
     }
 
-    .nav-links span:hover { color: var(--gold); }
+    .nav-links a:hover { color: var(--gold); }
+
+    /* ── HAMBURGER ── */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--gold);
+      transition: all 0.3s;
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(10,8,6,0.98);
+      z-index: 200;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .mobile-menu.open { display: flex; }
+
+    .mobile-menu a {
+      color: var(--white);
+      text-decoration: none;
+      font-family: var(--font-display);
+      font-size: 36px;
+      letter-spacing: 0.1em;
+      transition: color 0.3s;
+    }
+
+    .mobile-menu a:hover { color: var(--gold); }
+
+    .mobile-close {
+      position: absolute;
+      top: 30px;
+      right: 30px;
+      background: none;
+      border: none;
+      color: var(--gold);
+      font-size: 32px;
+      cursor: pointer;
+      line-height: 1;
+    }
 
     /* ── HERO ── */
     .hero {
@@ -546,6 +610,7 @@
     @media (max-width: 768px) {
       nav { padding: 16px 24px; }
       .nav-links { display: none; }
+      .hamburger { display: flex; }
       .before-after { grid-template-columns: 1fr; }
       .ba-arrow { transform: rotate(90deg); margin: 0 auto; }
       footer { flex-direction: column; align-items: flex-start; }
@@ -560,15 +625,27 @@
     ⚙ &nbsp; Something is being built here &nbsp; — &nbsp; Come back soon &nbsp; ⚙
   </div>
 
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" onclick="closeMobileMenu()">✕</button>
+    <a href="#transform" onclick="closeMobileMenu()">The Process</a>
+    <a href="#manifesto" onclick="closeMobileMenu()">Our Mission</a>
+    <a href="#services" onclick="closeMobileMenu()">Services</a>
+    <a href="#contact" onclick="closeMobileMenu()">Get Early Access</a>
+  </div>
+
   <!-- NAV -->
   <nav>
     <span class="nav-logo" onclick="scrollTo({top:0,behavior:'smooth'})" style="cursor:pointer;">CHRISTOPHER UNBROKEN</span>
     <ul class="nav-links">
-      <li><span onclick="scrollToId('transform')">The Process</span></li>
-      <li><span onclick="scrollToId('manifesto')">Our Mission</span></li>
-      <li><span onclick="scrollToId('services')">Services</span></li>
-      <li><span onclick="scrollToId('contact')">Get Early Access</span></li>
+      <li><a href="#transform">The Process</a></li>
+      <li><a href="#manifesto">Our Mission</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Get Early Access</a></li>
     </ul>
+    <button class="hamburger" onclick="openMobileMenu()" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
   </nav>
 
   <!-- HERO -->
@@ -731,8 +808,8 @@
     <p class="reveal" style="color: var(--muted); font-size: 14px; max-width: 460px; margin: 0 auto 40px; line-height: 1.8;">
       Drop your email. No spam. No noise. Just a message when the doors open.
     </p>
-    <div class="reveal" style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; max-width: 500px; margin: 0 auto;">
-      <input type="email" id="emailInput" placeholder="your@email.com" style="
+    <form action="https://formspree.io/f/mlgpprqa" method="POST" class="reveal" style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; max-width: 500px; margin: 0 auto;">
+      <input type="email" name="email" placeholder="your@email.com" required style="
         flex: 1; min-width: 240px;
         background: var(--deep);
         border: 1px solid rgba(201,125,46,0.3);
@@ -742,8 +819,8 @@
         font-size: 14px;
         outline: none;
       " />
-      <button class="btn-primary" style="white-space: nowrap;" onclick="handleNotify()">Notify Me</button>
-    </div>
+      <button type="submit" class="btn-primary" style="white-space: nowrap;">Notify Me</button>
+    </form>
   </section>
 
   <!-- FOOTER -->
@@ -759,6 +836,17 @@
   </footer>
 
   <script>
+    // Mobile menu
+    function openMobileMenu() {
+      document.getElementById('mobileMenu').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileMenu() {
+      document.getElementById('mobileMenu').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
     // Scroll helper
     function scrollToId(id) {
       const el = document.getElementById(id);
