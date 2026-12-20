@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>UNBROKEN_CHRIS — CRACKED</title>
-<meta name="description" content="CRACKED — 10-track debut album by Unbroken_chris.">
+<meta name="description" content="CRACKED — 9-track debut album by Unbroken_chris.">
 <meta property="og:title" content="UNBROKEN_CHRIS — CRACKED">
-<meta property="og:description" content="Stream the 10-track debut album CRACKED by Unbroken_chris.">
+<meta property="og:description" content="Stream the 9-track debut album CRACKED by Unbroken_chris.">
 <meta property="og:image" content="https://cbyrlee.github.io/cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -254,7 +254,7 @@
   </header>
 
   <section class="hero">
-    <div class="hero-kicker">Debut Album • 10 Tracks</div>
+    <div class="hero-kicker">Debut Album • 9 Tracks</div>
     <p class="hero-sub">CRACKED</p>
     <div class="hero-cta-row">
       <button class="btn-main" id="heroPlayBtn" onclick="togglePlay()">▶ Play Album</button>
@@ -274,7 +274,7 @@
 
   <div class="sec-head">
     <h2>CRACKED • Tracklist</h2>
-    <span id="catalogCount">10 tracks</span>
+    <span id="catalogCount">9 tracks</span>
   </div>
   <div class="track-list" id="trackList"></div>
 
@@ -590,20 +590,26 @@ function selectTrack(idx, autoPlay=false) {
   document.getElementById('dockTitle').textContent = tr.title;
   document.getElementById('audioSourceLabel').textContent = tr.audio ? 'Master MP3 Stream' : 'Built-In Dark Sub-Bass Beat';
 
-  // Render Lyric Theater
+  // Render Lyric Theater (prefer exact millisecond-synced bars when available)
   const container = document.getElementById('lyricLines');
   barElements = [];
   let barCounter = 0;
-  container.innerHTML = (tr.lyrics || []).map(ln => {
-    if (ln.startsWith('[') && ln.endsWith(']')) {
-      return `<div class="l-tag">${ln.replace(/[\[\]]/g, '')}</div>`;
-    }
-    const bi = barCounter++;
-    return `<div class="l-bar" data-bar="${bi}" onclick="jumpToBar(${bi})">${ln.replace(/</g,'&lt;')}</div>`;
-  }).join('') || '<div class="l-bar" style="opacity:0.75; cursor:default;">Master MP3 playing — full synced lyrics for this track coming soon. Tap Play to watch the sub-bass particle visualizer.</div>';
+  if (tr.synced && tr.synced.length) {
+    container.innerHTML = tr.synced.map((b, bi) =>
+      `<div class="l-bar" data-bar="${bi}" data-start="${b.s}" data-end="${b.e}" onclick="jumpToBar(${bi})">${String(b.t || '').replace(/</g,'&lt;')}</div>`
+    ).join('');
+  } else {
+    container.innerHTML = (tr.lyrics || []).map(ln => {
+      if (ln.startsWith('[') && ln.endsWith(']')) {
+        return `<div class="l-tag">${ln.replace(/[\[\]]/g, '')}</div>`;
+      }
+      const bi = barCounter++;
+      return `<div class="l-bar" data-bar="${bi}" onclick="jumpToBar(${bi})">${ln.replace(/</g,'&lt;')}</div>`;
+    }).join('') || '<div class="l-bar" style="opacity:0.75; cursor:default;">Master MP3 playing — full synced lyrics for this track coming soon. Tap Play to watch the sub-bass particle visualizer.</div>';
+  }
 
   barElements = Array.from(container.querySelectorAll('.l-bar[data-bar]'));
-  activeBarIdx = 0;
+  activeBarIdx = -1;
   highlightBar(0, false);
 
   stopSynthLoop();
@@ -631,13 +637,23 @@ function highlightBar(idx, scrollInto=false) {
     el.classList.toggle('near', Math.abs(i - activeBarIdx) === 1);
   });
   if (scrollInto && barElements[activeBarIdx]) {
-    barElements[activeBarIdx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    const box = document.getElementById('lyricLines');
+    const el = barElements[activeBarIdx];
+    const targetTop = el.offsetTop - box.offsetTop - (box.clientHeight / 2) + (el.clientHeight / 2);
+    box.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
   }
 }
 
-// Codex "Run It Back": tap any bar to jump with 1-bar context when playing
+// Tap any bar to jump to its exact millisecond vocal timestamp
 function jumpToBar(barIdx) {
-  highlightBar(barIdx, false);
+  const tr = tracks[currentIdx];
+  highlightBar(barIdx, true);
+  if (tr && tr.synced && tr.synced[barIdx] && !usingSynthBeat) {
+    audioEl.currentTime = Math.max(0, tr.synced[barIdx].s - 0.12);
+    if (!isPlaying) startPlayback();
+    showToast(`Jumped to ${fmtTime(tr.synced[barIdx].s)}`);
+    return;
+  }
   const contextIdx = Math.max(0, barIdx - 1);
   const ratio = barElements.length > 1 ? contextIdx / barElements.length : 0;
   if (usingSynthBeat) {
@@ -654,9 +670,20 @@ function updateProgressUI(cur, dur) {
   const pct = dur > 0 ? Math.min(100, (cur / dur) * 100) : 0;
   document.getElementById('scrubFill').style.width = pct + '%';
   document.getElementById('dockTime').textContent = `${fmtTime(cur)} / ${fmtTime(dur)}`;
-  if (isPlaying && barElements.length > 1 && dur > 0) {
-    const estIdx = Math.min(barElements.length - 1, Math.floor((cur / dur) * barElements.length));
-    if (estIdx !== activeBarIdx) highlightBar(estIdx, false);
+  if (barElements.length > 0 && dur > 0) {
+    const tr = tracks[currentIdx];
+    let targetIdx = activeBarIdx;
+    if (tr && tr.synced && tr.synced.length) {
+      let found = 0;
+      for (let i = 0; i < tr.synced.length; i++) {
+        if (cur >= tr.synced[i].s - 0.15) found = i;
+        else break;
+      }
+      targetIdx = found;
+    } else if (isPlaying && barElements.length > 1) {
+      targetIdx = Math.min(barElements.length - 1, Math.floor((cur / dur) * barElements.length));
+    }
+    if (targetIdx !== activeBarIdx) highlightBar(targetIdx, isPlaying);
   }
 }
 

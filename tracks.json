@@ -3,48 +3,1033 @@
     "id": "the-watcher",
     "num": "01",
     "title": "The Watcher",
-    "subtitle": "CRACKED \u2022 4:17",
+    "subtitle": "CRACKED • 4:17",
     "year": "2026",
     "audio": "tracks/01_the-watcher.mp3",
     "cover": "cover.jpg",
-    "note": "Opening the door in the dark\u2014paranoia, shadows, and watching every angle.",
-    "lyrics": []
+    "note": "Opening the door in the dark—paranoia, shadows, and watching every angle.",
+    "lyrics": [
+      "There you are.",
+      "Finally.",
+      "I was starting to panic.",
+      "You're almost three minutes late.",
+      "These binoculars are shit.",
+      "I gotta get some new ones.",
+      "You sit inside your job, working 'til your shift is finished.",
+      "I sit outside your job, trying not to act skittish.",
+      "You leave the house at six cause leaving early makes you safe.",
+      "I leave the house at five, camera zoomed in on your face.",
+      "You walk the dog at night, you always take a different route.",
+      "I watch the route you take, I love is what I'm all about.",
+      "You jog the street at night, keeping impressive pace.",
+      "I jog four houses behind, just thinking 'bout your face.",
+      "You shop the same grocery stores, two times a week.",
+      "I watch you shop those grocery stores and you've never seen me.",
+      "I'm two aisles off, you look at me, I play my role.",
+      "I'm two aisles off, I look at you, stare at your soul.",
+      "You changed the locks last week, dad bought on every door.",
+      "I peeked your locks last week like I picked the ones before.",
+      "You watch your favorite show every night before fall asleep.",
+      "I watch you watch your favorite show five to six times a week.",
+      "As I study your physique.",
+      "Every single day I call, twice an hour if rejected.",
+      "Keep calling every number till it ends up disconnected.",
+      "You switch up your route and hope it throws me off your trail.",
+      "I follow that route every single time without fail.",
+      "You change your number, thinking that a new one keeps me out.",
+      "I put a virus on your phone, I always know your route.",
+      "You told your cousin not to talk, 'cause something feels wrong.",
+      "I asked your cousin on a date, just to get you all alone.",
+      "You pack a bag and stay away, you trying to be safe.",
+      "I pack a bag the same night cause I know you're hiding place.",
+      "You hide a spare key in a spot, you think that no one knows.",
+      "I lift it from the plant, I know well all your secrets go.",
+      "I know you called the cops, told them something ain't right.",
+      "I was the cop they sent, to protect you every night.",
+      "Again I'm in your house, now making a sound.",
+      "Easy to be quiet, already know my way around.",
+      "Walking down your hallway, stop outside your door.",
+      "I just can't stand, you're not loving me anymore.",
+      "Slowly climb the stairs, never touched a single wall.",
+      "Gloves on both my hands, so I don't leave a trail.",
+      "Standing in the doorway, you're asleep in your bed.",
+      "I step in slow, the street light shining on your head.",
+      "Standing over you, looking down, you breathe soft in your sleep.",
+      "Standing over you, looking down, I slowly start to reach.",
+      "You wait, damn, my hand it almost reached your face.",
+      "You pull a blanket to your chin, there's someone in your space.",
+      "You're breathing panic in and out, the room is still.",
+      "I just enjoy my adrenaline, rush from the thrill.",
+      "It's okay, because I love you.",
+      "Pretty soon, you're gonna love me too."
+    ],
+    "synced": [
+      {
+        "s": 2.5,
+        "e": 3.36,
+        "t": "There you are."
+      },
+      {
+        "s": 4.15,
+        "e": 4.94,
+        "t": "Finally."
+      },
+      {
+        "s": 7.81,
+        "e": 8.75,
+        "t": "I was starting to panic."
+      },
+      {
+        "s": 9.54,
+        "e": 10.83,
+        "t": "You're almost three minutes late."
+      },
+      {
+        "s": 11.69,
+        "e": 12.69,
+        "t": "These binoculars are shit."
+      },
+      {
+        "s": 12.69,
+        "e": 13.99,
+        "t": "I gotta get some new ones."
+      },
+      {
+        "s": 19.59,
+        "e": 21.45,
+        "t": "You sit inside your job, working 'til your shift is finished."
+      },
+      {
+        "s": 22.46,
+        "e": 24.68,
+        "t": "I sit outside your job, trying not to act skittish."
+      },
+      {
+        "s": 25.26,
+        "e": 27.63,
+        "t": "You leave the house at six cause leaving early makes you safe."
+      },
+      {
+        "s": 28.63,
+        "e": 31.0,
+        "t": "I leave the house at five, camera zoomed in on your face."
+      },
+      {
+        "s": 31.65,
+        "e": 33.87,
+        "t": "You walk the dog at night, you always take a different route."
+      },
+      {
+        "s": 34.81,
+        "e": 37.17,
+        "t": "I watch the route you take, I love is what I'm all about."
+      },
+      {
+        "s": 38.04,
+        "e": 40.19,
+        "t": "You jog the street at night, keeping impressive pace."
+      },
+      {
+        "s": 40.84,
+        "e": 43.2,
+        "t": "I jog four houses behind, just thinking 'bout your face."
+      },
+      {
+        "s": 43.85,
+        "e": 46.36,
+        "t": "You shop the same grocery stores, two times a week."
+      },
+      {
+        "s": 46.87,
+        "e": 49.31,
+        "t": "I watch you shop those grocery stores and you've never seen me."
+      },
+      {
+        "s": 50.53,
+        "e": 52.61,
+        "t": "I'm two aisles off, you look at me, I play my role."
+      },
+      {
+        "s": 53.76,
+        "e": 55.98,
+        "t": "I'm two aisles off, I look at you, stare at your soul."
+      },
+      {
+        "s": 56.99,
+        "e": 59.07,
+        "t": "You changed the locks last week, dad bought on every door."
+      },
+      {
+        "s": 59.72,
+        "e": 62.08,
+        "t": "I peeked your locks last week like I picked the ones before."
+      },
+      {
+        "s": 63.38,
+        "e": 65.32,
+        "t": "You watch your favorite show every night before fall asleep."
+      },
+      {
+        "s": 66.03,
+        "e": 68.12,
+        "t": "I watch you watch your favorite show five to six times a week."
+      },
+      {
+        "s": 68.12,
+        "e": 69.48,
+        "t": "As I study your physique."
+      },
+      {
+        "s": 104.51,
+        "e": 106.74,
+        "t": "Every single day I call, twice an hour if rejected."
+      },
+      {
+        "s": 107.67,
+        "e": 109.61,
+        "t": "Keep calling every number till it ends up disconnected."
+      },
+      {
+        "s": 110.69,
+        "e": 112.98,
+        "t": "You switch up your route and hope it throws me off your trail."
+      },
+      {
+        "s": 113.84,
+        "e": 144.28,
+        "t": "I follow that route every single time without fail."
+      },
+      {
+        "s": 145.5,
+        "e": 147.59,
+        "t": "You change your number, thinking that a new one keeps me out."
+      },
+      {
+        "s": 148.81,
+        "e": 150.82,
+        "t": "I put a virus on your phone, I always know your route."
+      },
+      {
+        "s": 151.53,
+        "e": 153.97,
+        "t": "You told your cousin not to talk, 'cause something feels wrong."
+      },
+      {
+        "s": 154.91,
+        "e": 157.13,
+        "t": "I asked your cousin on a date, just to get you all alone."
+      },
+      {
+        "s": 157.92,
+        "e": 160.15,
+        "t": "You pack a bag and stay away, you trying to be safe."
+      },
+      {
+        "s": 161.01,
+        "e": 163.31,
+        "t": "I pack a bag the same night cause I know you're hiding place."
+      },
+      {
+        "s": 163.95,
+        "e": 166.32,
+        "t": "You hide a spare key in a spot, you think that no one knows."
+      },
+      {
+        "s": 167.26,
+        "e": 169.48,
+        "t": "I lift it from the plant, I know well all your secrets go."
+      },
+      {
+        "s": 170.63,
+        "e": 172.71,
+        "t": "I know you called the cops, told them something ain't right."
+      },
+      {
+        "s": 173.72,
+        "e": 176.09,
+        "t": "I was the cop they sent, to protect you every night."
+      },
+      {
+        "s": 176.8,
+        "e": 178.74,
+        "t": "Again I'm in your house, now making a sound."
+      },
+      {
+        "s": 179.82,
+        "e": 182.04,
+        "t": "Easy to be quiet, already know my way around."
+      },
+      {
+        "s": 183.05,
+        "e": 185.2,
+        "t": "Walking down your hallway, stop outside your door."
+      },
+      {
+        "s": 186.21,
+        "e": 217.36,
+        "t": "I just can't stand, you're not loving me anymore."
+      },
+      {
+        "s": 217.65,
+        "e": 220.09,
+        "t": "Slowly climb the stairs, never touched a single wall."
+      },
+      {
+        "s": 221.1,
+        "e": 223.39,
+        "t": "Gloves on both my hands, so I don't leave a trail."
+      },
+      {
+        "s": 224.4,
+        "e": 226.41,
+        "t": "Standing in the doorway, you're asleep in your bed."
+      },
+      {
+        "s": 227.27,
+        "e": 229.64,
+        "t": "I step in slow, the street light shining on your head."
+      },
+      {
+        "s": 230.5,
+        "e": 232.8,
+        "t": "Standing over you, looking down, you breathe soft in your sleep."
+      },
+      {
+        "s": 233.66,
+        "e": 235.74,
+        "t": "Standing over you, looking down, I slowly start to reach."
+      },
+      {
+        "s": 236.68,
+        "e": 238.83,
+        "t": "You wait, damn, my hand it almost reached your face."
+      },
+      {
+        "s": 239.83,
+        "e": 242.28,
+        "t": "You pull a blanket to your chin, there's someone in your space."
+      },
+      {
+        "s": 243.07,
+        "e": 245.15,
+        "t": "You're breathing panic in and out, the room is still."
+      },
+      {
+        "s": 246.08,
+        "e": 248.23,
+        "t": "I just enjoy my adrenaline, rush from the thrill."
+      },
+      {
+        "s": 250.6,
+        "e": 252.33,
+        "t": "It's okay, because I love you."
+      },
+      {
+        "s": 253.76,
+        "e": 255.7,
+        "t": "Pretty soon, you're gonna love me too."
+      }
+    ]
   },
   {
     "id": "one-tiny-crack",
     "num": "02",
     "title": "One Tiny Crack",
-    "subtitle": "CRACKED \u2022 4:40",
+    "subtitle": "CRACKED • 4:40",
     "year": "2026",
     "audio": "tracks/02_one-tiny-crack.mp3",
     "cover": "cover.jpg",
-    "note": "Where the spiral starts\u2014one small compromise that breaks everything wide open.",
-    "lyrics": []
+    "note": "Where the spiral starts—one small compromise that breaks everything wide open.",
+    "lyrics": [
+      "The fuck you looking at?",
+      "Oh, you think you the shit, don't you?",
+      "Strong,",
+      "good morals,",
+      "Raised right,",
+      "Bitch, please.",
+      "You ain't no different than the rest of them.",
+      "I saw you looking at me.",
+      "Don't act like you didn't glance.",
+      "You think that I'm scum, you never give me a chance.",
+      "Shut the fuck up.",
+      "You don't know a thing about me.",
+      "Who the hell are you to question me?",
+      "High and mighty, you think you never touch something as dirty as me.",
+      "Fool, your mind, if I want, I can't have anybody.",
+      "Been fucking lives up since before your grandpa's day.",
+      "Different bottles, different names, bitch, I always find a way.",
+      "I was in the wine, they pour when Romans throw a feast.",
+      "I was the smoke that filled the opium lungs out east.",
+      "I come in many different forms, but my hunger stays the same.",
+      "Every generation finds me and they give me a new name.",
+      "I don't care what you believe, I'm always on attack.",
+      "I don't need you to be weak, I just need one little crack.",
+      "I just need one little crack.",
+      "Take the lawyer on Main Street, keeps a Bible on his desk.",
+      "Never drank, never smoke, always called me grotesque.",
+      "Came home early on a Tuesday, saw his best friend's truck.",
+      "Heard his wife upstairs yelling out, getting fucked.",
+      "He drove around crying for hours, shaking hands on the wheel.",
+      "Had to find a way to kill what the cheating made him feel.",
+      "Swore he'd kill the pain and he would join guys like me.",
+      "First hit made him think this is what heaven feel like.",
+      "Fast forward two years, I worked my plan all along.",
+      "Now his money, pride, white soul, and hygiene all gone.",
+      "He wasn't worth celebrating, I feel my stomach and left.",
+      "I got work to do, going to spend some time on the rest.",
+      "The roof of fell two stories, dumb ass doctor gave him pills, 30 days of feeling better, then he stopped refills.",
+      "I kept telling him he hurt, so he found me in the parking lot.",
+      "Nervous and praying that he don't land in jail to rot.",
+      "The mother at the graveside, she lost her only son.",
+      "She wanted one good night's sleep, I gave that bitch more than one.",
+      "16 at a party and the stupid kids passed me round, none wanting to be.",
+      "The only one to put me down, a soldier home from overseas.",
+      "Flinching at slam door is a nervous one with him that keeps them coming back for more.",
+      "Different people, different reasons, every one of them the same, they all swore they'd never touch me.",
+      "Now they all know my name, now they all know my name.",
+      "Now you sitting there listening, thinking you're too smart for me.",
+      "Thinking this is just a song about some people you won't be, but you thought about me, didn't you?",
+      "A second, maybe two, and every time you think of me, I learn a little more about you.",
+      "So you better never think of me, don't never let me in.",
+      "Cuz the tiniest hairline cracker is all I need to begin.",
+      "I'm starving every second and I never get my fill.",
+      "Like a man is dying hungry, there ain't nothing I won't kill.",
+      "I'll take your family, take your plans, take your money, take your pride, take your mind, take your teeth, take the soap you used to buy, and there ain't a thing that you can do once I sink my teeth in you.",
+      "I'll take everything you've got, and still be hungry when I'm through, so go ahead and say you never, that's what all of them said.",
+      "But you're still thinking about me, I'm already in your head, stupid bitch."
+    ],
+    "synced": [
+      {
+        "s": 3.79,
+        "e": 5.19,
+        "t": "The fuck you looking at?"
+      },
+      {
+        "s": 6.49,
+        "e": 7.81,
+        "t": "Oh, you think you the shit, don't you?"
+      },
+      {
+        "s": 8.27,
+        "e": 9.4,
+        "t": "Strong,"
+      },
+      {
+        "s": 9.4,
+        "e": 9.87,
+        "t": "good morals,"
+      },
+      {
+        "s": 10.17,
+        "e": 11.38,
+        "t": "Raised right,"
+      },
+      {
+        "s": 12.01,
+        "e": 12.85,
+        "t": "Bitch, please."
+      },
+      {
+        "s": 15.12,
+        "e": 18.82,
+        "t": "You ain't no different than the rest of them."
+      },
+      {
+        "s": 27.91,
+        "e": 29.15,
+        "t": "I saw you looking at me."
+      },
+      {
+        "s": 29.15,
+        "e": 30.49,
+        "t": "Don't act like you didn't glance."
+      },
+      {
+        "s": 30.64,
+        "e": 33.09,
+        "t": "You think that I'm scum, you never give me a chance."
+      },
+      {
+        "s": 33.09,
+        "e": 33.71,
+        "t": "Shut the fuck up."
+      },
+      {
+        "s": 33.71,
+        "e": 35.05,
+        "t": "You don't know a thing about me."
+      },
+      {
+        "s": 35.05,
+        "e": 36.54,
+        "t": "Who the hell are you to question me?"
+      },
+      {
+        "s": 36.54,
+        "e": 38.96,
+        "t": "High and mighty, you think you never touch something as dirty as me."
+      },
+      {
+        "s": 39.05,
+        "e": 41.41,
+        "t": "Fool, your mind, if I want, I can't have anybody."
+      },
+      {
+        "s": 41.41,
+        "e": 43.63,
+        "t": "Been fucking lives up since before your grandpa's day."
+      },
+      {
+        "s": 43.78,
+        "e": 46.15,
+        "t": "Different bottles, different names, bitch, I always find a way."
+      },
+      {
+        "s": 46.15,
+        "e": 48.23,
+        "t": "I was in the wine, they pour when Romans throw a feast."
+      },
+      {
+        "s": 48.33,
+        "e": 50.51,
+        "t": "I was the smoke that filled the opium lungs out east."
+      },
+      {
+        "s": 50.62,
+        "e": 52.78,
+        "t": "I come in many different forms, but my hunger stays the same."
+      },
+      {
+        "s": 52.78,
+        "e": 55.29,
+        "t": "Every generation finds me and they give me a new name."
+      },
+      {
+        "s": 55.29,
+        "e": 57.32,
+        "t": "I don't care what you believe, I'm always on attack."
+      },
+      {
+        "s": 57.32,
+        "e": 59.47,
+        "t": "I don't need you to be weak, I just need one little crack."
+      },
+      {
+        "s": 63.02,
+        "e": 65.24,
+        "t": "I just need one little crack."
+      },
+      {
+        "s": 68.47,
+        "e": 71.0,
+        "t": "Take the lawyer on Main Street, keeps a Bible on his desk."
+      },
+      {
+        "s": 71.0,
+        "e": 72.4,
+        "t": "Never drank, never smoke, always called me grotesque."
+      },
+      {
+        "s": 72.4,
+        "e": 74.97,
+        "t": "Came home early on a Tuesday, saw his best friend's truck."
+      },
+      {
+        "s": 75.09,
+        "e": 77.22,
+        "t": "Heard his wife upstairs yelling out, getting fucked."
+      },
+      {
+        "s": 77.22,
+        "e": 79.94,
+        "t": "He drove around crying for hours, shaking hands on the wheel."
+      },
+      {
+        "s": 79.94,
+        "e": 82.24,
+        "t": "Had to find a way to kill what the cheating made him feel."
+      },
+      {
+        "s": 82.37,
+        "e": 84.64,
+        "t": "Swore he'd kill the pain and he would join guys like me."
+      },
+      {
+        "s": 84.64,
+        "e": 87.05,
+        "t": "First hit made him think this is what heaven feel like."
+      },
+      {
+        "s": 87.05,
+        "e": 89.48,
+        "t": "Fast forward two years, I worked my plan all along."
+      },
+      {
+        "s": 89.48,
+        "e": 92.15,
+        "t": "Now his money, pride, white soul, and hygiene all gone."
+      },
+      {
+        "s": 92.15,
+        "e": 94.66,
+        "t": "He wasn't worth celebrating, I feel my stomach and left."
+      },
+      {
+        "s": 94.66,
+        "e": 97.42,
+        "t": "I got work to do, going to spend some time on the rest."
+      },
+      {
+        "s": 150.76,
+        "e": 158.99,
+        "t": "The roof of fell two stories, dumb ass doctor gave him pills, 30 days of feeling better, then he stopped refills."
+      },
+      {
+        "s": 158.99,
+        "e": 161.63,
+        "t": "I kept telling him he hurt, so he found me in the parking lot."
+      },
+      {
+        "s": 161.68,
+        "e": 164.48,
+        "t": "Nervous and praying that he don't land in jail to rot."
+      },
+      {
+        "s": 164.48,
+        "e": 166.79,
+        "t": "The mother at the graveside, she lost her only son."
+      },
+      {
+        "s": 166.79,
+        "e": 169.61,
+        "t": "She wanted one good night's sleep, I gave that bitch more than one."
+      },
+      {
+        "s": 169.61,
+        "e": 172.8,
+        "t": "16 at a party and the stupid kids passed me round, none wanting to be."
+      },
+      {
+        "s": 172.8,
+        "e": 176.15,
+        "t": "The only one to put me down, a soldier home from overseas."
+      },
+      {
+        "s": 176.15,
+        "e": 179.67,
+        "t": "Flinching at slam door is a nervous one with him that keeps them coming back for more."
+      },
+      {
+        "s": 179.67,
+        "e": 184.06,
+        "t": "Different people, different reasons, every one of them the same, they all swore they'd never touch me."
+      },
+      {
+        "s": 184.06,
+        "e": 211.0,
+        "t": "Now they all know my name, now they all know my name."
+      },
+      {
+        "s": 219.44,
+        "e": 221.61,
+        "t": "Now you sitting there listening, thinking you're too smart for me."
+      },
+      {
+        "s": 221.61,
+        "e": 225.32,
+        "t": "Thinking this is just a song about some people you won't be, but you thought about me, didn't you?"
+      },
+      {
+        "s": 225.32,
+        "e": 228.35,
+        "t": "A second, maybe two, and every time you think of me, I learn a little more about you."
+      },
+      {
+        "s": 228.35,
+        "e": 230.73,
+        "t": "So you better never think of me, don't never let me in."
+      },
+      {
+        "s": 230.73,
+        "e": 232.98,
+        "t": "Cuz the tiniest hairline cracker is all I need to begin."
+      },
+      {
+        "s": 233.06,
+        "e": 235.39,
+        "t": "I'm starving every second and I never get my fill."
+      },
+      {
+        "s": 235.39,
+        "e": 236.89,
+        "t": "Like a man is dying hungry, there ain't nothing I won't kill."
+      },
+      {
+        "s": 236.89,
+        "e": 245.15,
+        "t": "I'll take your family, take your plans, take your money, take your pride, take your mind, take your teeth, take the soap you used to buy, and there ain't a thing that you can do once I sink my teeth in you."
+      },
+      {
+        "s": 245.15,
+        "e": 249.53,
+        "t": "I'll take everything you've got, and still be hungry when I'm through, so go ahead and say you never, that's what all of them said."
+      },
+      {
+        "s": 249.53,
+        "e": 278.5,
+        "t": "But you're still thinking about me, I'm already in your head, stupid bitch."
+      }
+    ]
   },
   {
     "id": "sedated-again",
     "num": "03",
     "title": "Sedated Again",
-    "subtitle": "CRACKED \u2022 4:17",
+    "subtitle": "CRACKED • 4:17",
     "year": "2026",
     "audio": "tracks/03_sedated-again.mp3",
     "cover": "cover.jpg",
-    "note": "Numb weight in the middle of the storm\u2014still standing, still breathing.",
-    "lyrics": []
+    "note": "Numb weight in the middle of the storm—still standing, still breathing.",
+    "lyrics": [
+      "Keep my brain sedated, cuz I'm always aggravated.",
+      "Nothing's making sense, confusion got me irritated.",
+      "The ceiling fan is spinning in a fucked up pattern.",
+      "Try to stay focused, but my thoughts stay scattered.",
+      "Hear somebody talking, but I can't hear what they say.",
+      "Every time I call out, their voices go away.",
+      "Feel like I'm asleep, though my eyes are wide open.",
+      "I stand completely still, but I feel like I'm in motion.",
+      "Something's in the attic, sometimes I hear it talking.",
+      "Footsteps on the floor, when no one should be walking.",
+      "Music playing somewhere, sounds like it's underwater.",
+      "Angels singing softly to the sound of someone's slaughter.",
+      "I'm starting to get dizzy, the world's starting to spin.",
+      "I thought this shit was over with, but here I go again.",
+      "Why? Here I go go go go go go go go go go go go go go go",
+      "go go go go go go go go go",
+      "go go go go go go",
+      "Music playing somewhere, sounds like it's underwater.",
+      "Angels singing softly to the sound of someone's slaughter.",
+      "I'm starting to get dizzy, the world's starting to spin.",
+      "I thought this shit was over with, but here I go again.",
+      "Why? Here I go go go go go go go go go go go go go go go go go",
+      "go go go go go go go go go go go go go go go go go go go go go go go go go go go",
+      "Clock hand moving slow.",
+      "I feel like I am rushed.",
+      "Tell myself to take it slow, but myself I do not trust.",
+      "The hallways getting longer every time I try to leave.",
+      "Walls whisper Chris give up, but I will not concede.",
+      "I hear choir singing.",
+      "Their voices cracked and strained.",
+      "What the hell is happening?",
+      "What if I'm deranged?",
+      "Mumble rumble tumble.",
+      "I stumbled through the door, I land back in my bed again.",
+      "The same one as before, the clock is staring at me.",
+      "Been doing that all week, my phone may ring constantly.",
+      "But nobody ever speaks.",
+      "My blunt lays on my dresser.",
+      "Calling out my name, better smoke it to the roast before I fucking go insane.",
+      "I'm insane inside. Whatever. Lazy crazy wavy. Maybe I'm awake. Maybe I'm a memory that somebody didn't make. The lamp light's bouncing in a strange rhythm. Need my medicine, but my medicine causes symptoms. Trying to stay quiet, something's growling in the distance. Minutes last forever, I was over in an instant. Something isn't right. Am I even in my house? Wedding pictures on the wall, but that woman is not my spouse. I slowly start to panic. The room spins again. The floor starts moving slowly. I know this is the end.",
+      "What the fuck, man?",
+      "Lazy crazy wavy.",
+      "Maybe I'm awake.",
+      "Maybe I'm a memory that somebody didn't make.",
+      "The lamp light's bouncing",
+      "in a strange rhythm.",
+      "Need my medicine, but my medicine causes symptoms.",
+      "Trying to stay quiet, something's growling in the distance.",
+      "Minutes last forever, I was over in an instant.",
+      "Something isn't right. Am I even in my house? Wedding pictures on the wall, but that woman is not my spouse. I slowly start to panic. The room spins again. The floor starts moving slowly. I know this is the end. What the fuck, man? What the fuck? Alarm clock finally wakes me. I try to call my head. The same shit happens every day. Since they pronounced me dead, am I really breathing? Am I really in my bed? What if I buzzed awake the whole time and I'm dreaming now instead? I'm always sleepy.",
+      "But I'm never tired. Guess I'm gonna just lay back down.",
+      "Well, I'm not sure. I'm not sure, y'all. Nah, bitches.",
+      "I can't believe I'm dead.",
+      "I'm fucking dead."
+    ],
+    "synced": [
+      {
+        "s": 28.52,
+        "e": 31.62,
+        "t": "Keep my brain sedated, cuz I'm always aggravated."
+      },
+      {
+        "s": 31.84,
+        "e": 35.12,
+        "t": "Nothing's making sense, confusion got me irritated."
+      },
+      {
+        "s": 35.3,
+        "e": 38.87,
+        "t": "The ceiling fan is spinning in a fucked up pattern."
+      },
+      {
+        "s": 39.12,
+        "e": 42.45,
+        "t": "Try to stay focused, but my thoughts stay scattered."
+      },
+      {
+        "s": 42.83,
+        "e": 45.72,
+        "t": "Hear somebody talking, but I can't hear what they say."
+      },
+      {
+        "s": 45.72,
+        "e": 49.34,
+        "t": "Every time I call out, their voices go away."
+      },
+      {
+        "s": 49.99,
+        "e": 52.88,
+        "t": "Feel like I'm asleep, though my eyes are wide open."
+      },
+      {
+        "s": 53.05,
+        "e": 56.63,
+        "t": "I stand completely still, but I feel like I'm in motion."
+      },
+      {
+        "s": 56.97,
+        "e": 60.1,
+        "t": "Something's in the attic, sometimes I hear it talking."
+      },
+      {
+        "s": 60.48,
+        "e": 63.63,
+        "t": "Footsteps on the floor, when no one should be walking."
+      },
+      {
+        "s": 64.05,
+        "e": 67.58,
+        "t": "Music playing somewhere, sounds like it's underwater."
+      },
+      {
+        "s": 67.84,
+        "e": 71.08,
+        "t": "Angels singing softly to the sound of someone's slaughter."
+      },
+      {
+        "s": 71.22,
+        "e": 74.45,
+        "t": "I'm starting to get dizzy, the world's starting to spin."
+      },
+      {
+        "s": 74.7,
+        "e": 77.92,
+        "t": "I thought this shit was over with, but here I go again."
+      },
+      {
+        "s": 78.03,
+        "e": 82.2,
+        "t": "Why? Here I go go go go go go go go go go go go go go go"
+      },
+      {
+        "s": 82.2,
+        "e": 85.56,
+        "t": "go go go go go go go go go"
+      },
+      {
+        "s": 85.56,
+        "e": 88.08,
+        "t": "go go go go go go"
+      },
+      {
+        "s": 104.22,
+        "e": 107.42,
+        "t": "Music playing somewhere, sounds like it's underwater."
+      },
+      {
+        "s": 107.69,
+        "e": 110.89,
+        "t": "Angels singing softly to the sound of someone's slaughter."
+      },
+      {
+        "s": 111.08,
+        "e": 114.36,
+        "t": "I'm starting to get dizzy, the world's starting to spin."
+      },
+      {
+        "s": 114.55,
+        "e": 118.06,
+        "t": "I thought this shit was over with, but here I go again."
+      },
+      {
+        "s": 118.06,
+        "e": 125.11,
+        "t": "Why? Here I go go go go go go go go go go go go go go go go go"
+      },
+      {
+        "s": 125.11,
+        "e": 139.12,
+        "t": "go go go go go go go go go go go go go go go go go go go go go go go go go go go"
+      },
+      {
+        "s": 139.69,
+        "e": 141.53,
+        "t": "Clock hand moving slow."
+      },
+      {
+        "s": 141.69,
+        "e": 143.21,
+        "t": "I feel like I am rushed."
+      },
+      {
+        "s": 143.41,
+        "e": 146.43,
+        "t": "Tell myself to take it slow, but myself I do not trust."
+      },
+      {
+        "s": 146.43,
+        "e": 150.33,
+        "t": "The hallways getting longer every time I try to leave."
+      },
+      {
+        "s": 150.33,
+        "e": 154.23,
+        "t": "Walls whisper Chris give up, but I will not concede."
+      },
+      {
+        "s": 154.23,
+        "e": 158.13,
+        "t": "I hear choir singing."
+      },
+      {
+        "s": 158.13,
+        "e": 162.03,
+        "t": "Their voices cracked and strained."
+      },
+      {
+        "s": 162.03,
+        "e": 165.93,
+        "t": "What the hell is happening?"
+      },
+      {
+        "s": 165.93,
+        "e": 169.83,
+        "t": "What if I'm deranged?"
+      },
+      {
+        "s": 169.83,
+        "e": 173.73,
+        "t": "Mumble rumble tumble."
+      },
+      {
+        "s": 173.73,
+        "e": 177.63,
+        "t": "I stumbled through the door, I land back in my bed again."
+      },
+      {
+        "s": 177.63,
+        "e": 181.53,
+        "t": "The same one as before, the clock is staring at me."
+      },
+      {
+        "s": 181.53,
+        "e": 185.43,
+        "t": "Been doing that all week, my phone may ring constantly."
+      },
+      {
+        "s": 185.43,
+        "e": 189.33,
+        "t": "But nobody ever speaks."
+      },
+      {
+        "s": 189.33,
+        "e": 193.23,
+        "t": "My blunt lays on my dresser."
+      },
+      {
+        "s": 193.23,
+        "e": 197.13,
+        "t": "Calling out my name, better smoke it to the roast before I fucking go insane."
+      },
+      {
+        "s": 197.13,
+        "e": 201.03,
+        "t": "I'm insane inside. Whatever. Lazy crazy wavy. Maybe I'm awake. Maybe I'm a memory that somebody didn't make. The lamp light's bouncing in a strange rhythm. Need my medicine, but my medicine causes symptoms. Trying to stay quiet, something's growling in the distance. Minutes last forever, I was over in an instant. Something isn't right. Am I even in my house? Wedding pictures on the wall, but that woman is not my spouse. I slowly start to panic. The room spins again. The floor starts moving slowly. I know this is the end."
+      },
+      {
+        "s": 201.03,
+        "e": 204.93,
+        "t": "What the fuck, man?"
+      },
+      {
+        "s": 204.93,
+        "e": 208.83,
+        "t": "Lazy crazy wavy."
+      },
+      {
+        "s": 208.83,
+        "e": 212.73,
+        "t": "Maybe I'm awake."
+      },
+      {
+        "s": 212.73,
+        "e": 216.63,
+        "t": "Maybe I'm a memory that somebody didn't make."
+      },
+      {
+        "s": 216.63,
+        "e": 220.53,
+        "t": "The lamp light's bouncing"
+      },
+      {
+        "s": 220.53,
+        "e": 224.43,
+        "t": "in a strange rhythm."
+      },
+      {
+        "s": 224.43,
+        "e": 228.33,
+        "t": "Need my medicine, but my medicine causes symptoms."
+      },
+      {
+        "s": 228.33,
+        "e": 232.23,
+        "t": "Trying to stay quiet, something's growling in the distance."
+      },
+      {
+        "s": 232.23,
+        "e": 236.12,
+        "t": "Minutes last forever, I was over in an instant."
+      },
+      {
+        "s": 236.12,
+        "e": 240.02,
+        "t": "Something isn't right. Am I even in my house? Wedding pictures on the wall, but that woman is not my spouse. I slowly start to panic. The room spins again. The floor starts moving slowly. I know this is the end. What the fuck, man? What the fuck? Alarm clock finally wakes me. I try to call my head. The same shit happens every day. Since they pronounced me dead, am I really breathing? Am I really in my bed? What if I buzzed awake the whole time and I'm dreaming now instead? I'm always sleepy."
+      },
+      {
+        "s": 240.02,
+        "e": 243.92,
+        "t": "But I'm never tired. Guess I'm gonna just lay back down."
+      },
+      {
+        "s": 243.92,
+        "e": 247.81,
+        "t": "Well, I'm not sure. I'm not sure, y'all. Nah, bitches."
+      },
+      {
+        "s": 247.81,
+        "e": 251.71,
+        "t": "I can't believe I'm dead."
+      },
+      {
+        "s": 251.71,
+        "e": 255.71,
+        "t": "I'm fucking dead."
+      }
+    ]
   },
   {
     "id": "parasite-remastered",
     "num": "04",
     "title": "Parasite (Remastered)",
-    "subtitle": "CRACKED \u2022 4:52",
+    "subtitle": "CRACKED • 4:52",
     "year": "2026",
     "audio": "tracks/04_parasite-remastered.mp3",
     "cover": "cover.jpg",
     "note": "Calling out the demon feeding off your time, your peace, and your name.",
     "lyrics": [
-      "[Instrumental Intro, spoken word]",
       "You aren't alone..",
-      "[Verse 1: male spoken word rap]",
       "Ten years of attraction, complicated history",
       "Best friends that never figured out love's true mystery",
       "She knocked upon my door, started taking off her clothes",
@@ -59,16 +1044,14 @@
       "I made my own choice, with no way to understand",
       "She wasn't there to hurt me, she wasn't in control",
       "She was already drowning in that white rabbit hole",
-      "That shit completely takes over, parasite in your soul",
       "No more control, you watch yourself dig your own hole",
       "She was hopelessly addicted, came walking through my door",
       "Not the friend I once loved, she wasn't there anymore...",
       "Damn.",
-      "[Instrumental Break, male spoken words]",
       "It's not your fault pretty thing.....",
-      "I know now.....you were a prisoner in your own life...",
+      "I know now.....",
+      "You were a prisoner in your own life...",
       "Like me...",
-      "[Verse 2: male spoken word rap]",
       "Less than a month later, chilling out on my bed",
       "Finished my last hit, blizzards swirled in my head",
       "Red alert, I need more, It came without a choice",
@@ -86,10 +1069,9 @@
       "I could see the fucking ending, understood what lay ahead",
       "But I wasn't thinking for myself, the dopes thinking instead",
       "The dope did my thinking.",
-      "[Instrumental Break]",
-      "Get out of my fucking....everything....",
+      "Get out of my fucking....",
+      "everything....",
       "Please leave me alone.",
-      "[Verse 3: male spoken word rap]",
       "It decides when you get hungry, when you sleep and when you eat",
       "Who you call and who you visit, where you drive and who you meet",
       "You can hate the fucking people, hate the house and hate the crowd",
@@ -108,11 +1090,10 @@
       "You can swear you're going home, get your jacket, grab your keys",
       "Then somebody says \"have a hit\", plans instantly forgotten",
       "Sit right back down, pull out your pipe as your soul continues rottin'",
-      "[Instrumental Break]",
-      "Are you kidding me? What the fuck, man?",
-      "Don't think, don't think, don't think...",
+      "Are you kidding me?",
+      "What the fuck, man?",
+      "Don't think, don't think, don't think, don't think...",
       "Just smoke.",
-      "[Verse 4: male spoken word rap]",
       "You can have a plate of food, it'll sit until it's cold",
       "Kill your hunger with a hit as you swear you're in control",
       "Stay awake another morning, waste away another day",
@@ -129,229 +1110,1519 @@
       "To some mother fucking kids while the drug was in my head",
       "Talking freedom, talking stigma, making arguments for choice",
       "But it wasn't me talking, the drug controlled my voice.",
-      "[Pause, musical break, male spoken words]",
       "You're no longer making your own decisions,",
       "You think you're making every decision...until later.",
       "Youre just a paralyzed passenger.",
       "In your own car...",
-      "Better hold on tight...",
-      "Better hold on tight...",
-      "[Powerful drop, instrumental outro, spoken words]",
-      "Better hold on tight...",
-      "[End]"
+      "better hold on tight.",
+      "better hold on tight."
+    ],
+    "synced": [
+      {
+        "s": 9.38,
+        "e": 10.86,
+        "t": "You aren't alone.."
+      },
+      {
+        "s": 16.48,
+        "e": 18.25,
+        "t": "Ten years of attraction, complicated history"
+      },
+      {
+        "s": 19.43,
+        "e": 22.22,
+        "t": "Best friends that never figured out love's true mystery"
+      },
+      {
+        "s": 23.22,
+        "e": 25.21,
+        "t": "She knocked upon my door, started taking off her clothes"
+      },
+      {
+        "s": 25.21,
+        "e": 27.01,
+        "t": "I noticed she was smoking, she was worried I'd oppose"
+      },
+      {
+        "s": 27.01,
+        "e": 28.77,
+        "t": "I knew about that pipe, knew the shit could ruin lives"
+      },
+      {
+        "s": 28.77,
+        "e": 30.52,
+        "t": "But in a two head battle you know which survives"
+      },
+      {
+        "s": 30.52,
+        "e": 32.58,
+        "t": "She was embarrassed nervous went to put the pipe away"
+      },
+      {
+        "s": 32.58,
+        "e": 34.31,
+        "t": "I said juss chill, let's smoke,everything's okay"
+      },
+      {
+        "s": 34.31,
+        "e": 35.96,
+        "t": "Talking to myself, have you lost your fuckin mind?"
+      },
+      {
+        "s": 35.96,
+        "e": 37.74,
+        "t": "Ain't no drug gonna stop me hitting from behind"
+      },
+      {
+        "s": 37.74,
+        "e": 39.49,
+        "t": "She didn't pressure, no persuasion, didn't force my hand"
+      },
+      {
+        "s": 39.49,
+        "e": 41.28,
+        "t": "I made my own choice, with no way to understand"
+      },
+      {
+        "s": 41.28,
+        "e": 43.14,
+        "t": "She wasn't there to hurt me, she wasn't in control"
+      },
+      {
+        "s": 43.14,
+        "e": 46.76,
+        "t": "She was already drowning in that white rabbit hole"
+      },
+      {
+        "s": 46.76,
+        "e": 48.65,
+        "t": "No more control, you watch yourself dig your own hole"
+      },
+      {
+        "s": 48.65,
+        "e": 52.1,
+        "t": "She was hopelessly addicted, came walking through my door"
+      },
+      {
+        "s": 52.1,
+        "e": 54.75,
+        "t": "Not the friend I once loved, she wasn't there anymore..."
+      },
+      {
+        "s": 54.75,
+        "e": 55.94,
+        "t": "Damn."
+      },
+      {
+        "s": 61.14,
+        "e": 62.75,
+        "t": "It's not your fault pretty thing....."
+      },
+      {
+        "s": 64.6,
+        "e": 65.5,
+        "t": "I know now....."
+      },
+      {
+        "s": 66.95,
+        "e": 70.16,
+        "t": "You were a prisoner in your own life..."
+      },
+      {
+        "s": 70.16,
+        "e": 71.01,
+        "t": "Like me..."
+      },
+      {
+        "s": 73.31,
+        "e": 76.79,
+        "t": "Less than a month later, chilling out on my bed"
+      },
+      {
+        "s": 76.79,
+        "e": 78.7,
+        "t": "Finished my last hit, blizzards swirled in my head"
+      },
+      {
+        "s": 78.7,
+        "e": 80.61,
+        "t": "Red alert, I need more, It came without a choice"
+      },
+      {
+        "s": 80.61,
+        "e": 82.63,
+        "t": "Drug made the decision, but it used my fucking voice"
+      },
+      {
+        "s": 82.63,
+        "e": 84.58,
+        "t": "The drug was deciding what considerations I made"
+      },
+      {
+        "s": 84.58,
+        "e": 86.54,
+        "t": "Just a need that showed up, instantaneous pain"
+      },
+      {
+        "s": 86.54,
+        "e": 88.59,
+        "t": "Then it hit me like a ton of concentrated c4"
+      },
+      {
+        "s": 88.59,
+        "e": 90.54,
+        "t": "Fucking hooked, said goodbye to the life I knew before"
+      },
+      {
+        "s": 90.54,
+        "e": 92.38,
+        "t": "I knew there was a consequence for every hit I choose"
+      },
+      {
+        "s": 92.38,
+        "e": 94.32,
+        "t": "Every dollar, every friendship, everything I'm gonna lose"
+      },
+      {
+        "s": 94.32,
+        "e": 96.33,
+        "t": "But the worst part wasn't knowing I was about to go down"
+      },
+      {
+        "s": 96.33,
+        "e": 98.26,
+        "t": "It was watching me systematically shut my morals down"
+      },
+      {
+        "s": 98.26,
+        "e": 100.25,
+        "t": "I buried that conclusion, deep down inside my brain"
+      },
+      {
+        "s": 100.25,
+        "e": 102.37,
+        "t": "Keep on smoking, keep on spending, keep repeating it again"
+      },
+      {
+        "s": 102.37,
+        "e": 104.33,
+        "t": "I could see the fucking ending, understood what lay ahead"
+      },
+      {
+        "s": 104.33,
+        "e": 106.44,
+        "t": "But I wasn't thinking for myself, the dopes thinking instead"
+      },
+      {
+        "s": 106.44,
+        "e": 107.54,
+        "t": "The dope did my thinking."
+      },
+      {
+        "s": 108.74,
+        "e": 109.81,
+        "t": "Get out of my fucking...."
+      },
+      {
+        "s": 109.81,
+        "e": 110.31,
+        "t": "everything...."
+      },
+      {
+        "s": 112.34,
+        "e": 113.69,
+        "t": "Please leave me alone."
+      },
+      {
+        "s": 123.11,
+        "e": 124.85,
+        "t": "It decides when you get hungry, when you sleep and when you eat"
+      },
+      {
+        "s": 124.85,
+        "e": 126.68,
+        "t": "Who you call and who you visit, where you drive and who you meet"
+      },
+      {
+        "s": 126.68,
+        "e": 128.48,
+        "t": "You can hate the fucking people, hate the house and hate the crowd"
+      },
+      {
+        "s": 128.48,
+        "e": 130.21,
+        "t": "Still be sitting there for hours, fake laughs ringing loud"
+      },
+      {
+        "s": 130.21,
+        "e": 131.91,
+        "t": "Many hours spent chilling with some people you despise"
+      },
+      {
+        "s": 131.91,
+        "e": 133.6,
+        "t": "Laughing at their stupid jokes, looking right into their eyes"
+      },
+      {
+        "s": 133.6,
+        "e": 135.52,
+        "t": "Every second you're pretending, deep inside you feel like shit"
+      },
+      {
+        "s": 135.52,
+        "e": 137.36,
+        "t": "But you'll smile, call them brother if they're passing you a hit"
+      },
+      {
+        "s": 137.36,
+        "e": 139.15,
+        "t": "You may not want to be around them, still you laugh nonchalant"
+      },
+      {
+        "s": 139.15,
+        "e": 140.96,
+        "t": "Listen to their fucked up stories, because a hit is all you want"
+      },
+      {
+        "s": 140.96,
+        "e": 142.64,
+        "t": "You can know they're using you, and know they're full of lies"
+      },
+      {
+        "s": 142.64,
+        "e": 144.41,
+        "t": "And still be asking how they're doing with concern in your eyes"
+      },
+      {
+        "s": 144.41,
+        "e": 146.21,
+        "t": "That's the shit I can't explain to someone who's never been"
+      },
+      {
+        "s": 146.21,
+        "e": 147.96,
+        "t": "To the traps that I have lived in, to the lengths that I have been"
+      },
+      {
+        "s": 147.96,
+        "e": 149.81,
+        "t": "You can hate the place you're chilling at the drug won't let you leave"
+      },
+      {
+        "s": 149.81,
+        "e": 151.66,
+        "t": "You can swear you're going home, get your jacket, grab your keys"
+      },
+      {
+        "s": 151.66,
+        "e": 153.49,
+        "t": "Then somebody says \"have a hit\", plans instantly forgotten"
+      },
+      {
+        "s": 153.49,
+        "e": 156.41,
+        "t": "Sit right back down, pull out your pipe as your soul continues rottin'"
+      },
+      {
+        "s": 197.0,
+        "e": 198.12,
+        "t": "Are you kidding me?"
+      },
+      {
+        "s": 200.15,
+        "e": 201.63,
+        "t": "What the fuck, man?"
+      },
+      {
+        "s": 202.36,
+        "e": 204.45,
+        "t": "Don't think, don't think, don't think, don't think..."
+      },
+      {
+        "s": 204.45,
+        "e": 205.01,
+        "t": "Just smoke."
+      },
+      {
+        "s": 205.01,
+        "e": 206.56,
+        "t": "You can have a plate of food, it'll sit until it's cold"
+      },
+      {
+        "s": 206.56,
+        "e": 208.09,
+        "t": "Kill your hunger with a hit as you swear you're in control"
+      },
+      {
+        "s": 208.09,
+        "e": 209.82,
+        "t": "Stay awake another morning, waste away another day"
+      },
+      {
+        "s": 209.82,
+        "e": 211.62,
+        "t": "Body screams at you to sleep, but more hits are on the way"
+      },
+      {
+        "s": 211.62,
+        "e": 213.52,
+        "t": "Miss a call from someone loving, let it ring until it quits"
+      },
+      {
+        "s": 213.52,
+        "e": 215.39,
+        "t": "Then answer for a stranger who might have another hit"
+      },
+      {
+        "s": 215.39,
+        "e": 217.15,
+        "t": "Friends wonder where you've gone your family stay dismayed"
+      },
+      {
+        "s": 217.15,
+        "e": 219.36,
+        "t": "You know that they know but you still put on the charade"
+      },
+      {
+        "s": 219.36,
+        "e": 221.01,
+        "t": "The fucked-up thing about it, you still think you're making sense"
+      },
+      {
+        "s": 221.01,
+        "e": 222.81,
+        "t": "Swear you took a shower when you know you've got a stench"
+      },
+      {
+        "s": 222.81,
+        "e": 224.6,
+        "t": "You justify bad decisions, easily ignore your sins"
+      },
+      {
+        "s": 224.6,
+        "e": 226.35,
+        "t": "Then repeat the same decisions when the craving comes again"
+      },
+      {
+        "s": 226.35,
+        "e": 228.25,
+        "t": "Now I sit here looking back, recalling things I'd said"
+      },
+      {
+        "s": 228.25,
+        "e": 229.85,
+        "t": "To some mother fucking kids while the drug was in my head"
+      },
+      {
+        "s": 229.85,
+        "e": 231.65,
+        "t": "Talking freedom, talking stigma, making arguments for choice"
+      },
+      {
+        "s": 231.65,
+        "e": 233.76,
+        "t": "But it wasn't me talking, the drug controlled my voice."
+      },
+      {
+        "s": 236.7,
+        "e": 238.62,
+        "t": "You're no longer making your own decisions,"
+      },
+      {
+        "s": 240.35,
+        "e": 274.11,
+        "t": "You think you're making every decision...until later."
+      },
+      {
+        "s": 277.2,
+        "e": 278.91,
+        "t": "Youre just a paralyzed passenger."
+      },
+      {
+        "s": 280.71,
+        "e": 281.32,
+        "t": "In your own car..."
+      },
+      {
+        "s": 282.73,
+        "e": 283.71,
+        "t": "better hold on tight."
+      },
+      {
+        "s": 289.33,
+        "e": 291.19,
+        "t": "better hold on tight."
+      }
     ]
   },
   {
     "id": "dont-you-dare",
     "num": "05",
     "title": "Don't You Dare (Slow Mix)",
-    "subtitle": "CRACKED \u2022 5:01",
+    "subtitle": "CRACKED • 5:01",
     "year": "2026",
     "audio": "tracks/05_dont-you-dare.mp3",
     "cover": "cover.jpg",
-    "note": "Low-tempo warning shot\u2014heavy bass, zero hesitation, zero mercy.",
-    "lyrics": []
-  },
-  {
-    "id": "the-truth",
-    "num": "06",
-    "title": "The Truth",
-    "subtitle": "CRACKED \u2022 4:29",
-    "year": "2026",
-    "audio": "tracks/06_the-truth.mp3",
-    "cover": "cover.jpg",
-    "note": "Stripped-down honesty with nowhere left to hide.",
+    "note": "Low-tempo warning shot—heavy bass, zero hesitation, zero mercy.",
     "lyrics": [
-      "[Intro]",
-      "[Mood: Raw, unrehearsed, shaky breath]",
-      "(Clear throat)",
-      "Look... before the beat even starts, I just... I gotta say this.",
-      "Im so sorry, apologies from my heart.",
-      "[pause]",
-      "[Spoken male voice]",
-      "I spent a long time hiding behind a screen, using your kindness to fund my own destruction.",
-      "I ain't making excuses... I'm just finally telling the truth.",
-      "I hope you can hear me.",
-      "[Verse 1 - Male Rapper, clipped, monotone on-beat talk-rap, no singing]",
-      "[Mood: Cold, clinical, direct accountability]",
-      "Cold glass against my palm... 3 AM, that blue tint glow.",
-      "Composing some new fiction... just to move some fucking dough.",
-      "\"Yo, I\u2019m starving,\" \"Kids are hurting,\"\u2014look, I\u2019m really in a hole.",
-      "Knowin' damn well I\u2019m just bartering my fucking soul.",
-      "I saw your names appearing... every notification pinged.",
-      "Like a scavenger, I\u2019m snatching every donation winged.",
-      "I wasn't hitting Safeway, I wasn't buying food.",
-      "I was in a filthy alley in a desperate fucking mood.",
-      "The shame is like a weighted vest, the craving is a beast.",
-      "I sat down at your table just to turn around and feast\u2014",
-      "On your kindness, your finances, the love you thought was true.",
-      "I\u2019m looking at the history and I\u2019m disgusted by the view.",
-      "[Chant - Male Rapper, monotone on-beat, rap-chant only, no melody]",
-      "[Mood: Repetitive, percussive, aggressive]",
-      "I owe you more than currency, I owe you the truth.",
-      "I traded every loyalty for a hit inside a booth.",
-      "No more excuses, no more \"I\u2019m sick\" shit.",
-      "I burned every bridge just to keep the damn wick lit.",
-      "I owe you more than currency, I owe you the truth.",
-      "(I owe you the truth)",
-      "(The fucking truth)",
-      "[Instrumental Ride \u2014 8 bars \u2014 dark piano, heavy bass, no vocals]",
-      "[Verse 2 - monotone Male Rapper, smooth talk-rap, behind-the-beat]",
-      "[Mood: Intense, frustrated, raw energy]",
-      "Powerless? Fuck that. That ain't a goddamn shield.",
-      "The trauma that I caused you, man, that shit was fucking real.",
-      "I exploited every heartbeat, I played you like a fool.",
-      "Using your compassion as a fucking smoking tool.",
-      "You thought you were the lifeline, helping me to stand.",
-      "I was just a parasite with a pipe in my hand.",
-      "It\u2019s a hollow-point emotion, a gut-shot to my pride.",
-      "Realizing all the solid people I took for a ride.",
-      "To my sisters, to my brothers, to the strangers who gave.",
-      "I was robbing your pockets just to decorate my grave.",
-      "I ain't asking for a pass, I ain't asking for a cent.",
-      "I\u2019m just owning every single dirty dollar that I spent.",
-      "[Extended Instrumental \u2014 8 bars \u2014 let the beat ride, grimey and slow]",
-      "[Bridge - monotone Male Rapper, haunted, slowed talk-rap]",
-      "[Mood: Vulnerable, shattered, quiet]",
-      "I\u2014 I can\u2019t un-type the words.",
-      "I can\u2019t un-spend the cash.",
-      "I\u2019m standing in the wreckage and the fucking ash.",
-      "Looking at the screen...",
-      "Seeing all the \"likes\" on a goddamn lie.",
-      "Wondering how the fuck I let the real me die.",
-      "[Male Rapper, low, direct talk-rap]",
-      "[Mood: Resigned but firm, finality]",
-      "I\u2019m taking control.",
-      "For real this time.",
-      "Fuck the noise.",
-      "(FUCK THE NOISE!)",
-      "[Instrumental let The beat Ride for eight bars]",
-      "[Final Outro - Spoken Word, no beat, just ambient room noise]",
-      "[Mood: Deeply sincere, warm, emotional]",
-      "[Beat cuts out]",
-      "I know there\u2019s people out there listening to this who care about me.",
-      "People who loved me so much they hit that 'send' button even when they had a feeling something wasn't right.",
-      "You chose to help me anyway. You chose to love me even when I was unlovable.",
-      "I love you for that. I thank you for that from the bottom of my heart.",
-      "I\u2019m coming back. I\u2019m doing the work.",
-      "I can't wait to actually be a part of your lives again... the right way this time.",
-      "For real. Thank you.",
-      "[End]"
+      "I am the chemical remedy severing memory readily bedding in pain,",
+      "settle in jealousy, chemical therapy steadily feeding your brain.",
+      "You were a casualty tragedy gravity pulling you into the abyss.",
+      "I was the alchemy strategy majesty giving you ignorant bliss.",
+      "Now you are pondering, wandering, squandering all of our beautiful years.",
+      "Looking at clinics and cynical critics who feed on your ultimate fears.",
+      "If you get sober it's over the closure is nothing but absolute death.",
+      "I am the phantom, the menace that's choking you out to your very last breath.",
+      "You want a miracle, spiritual, lyrical healing to make you feel whole.",
+      "I am the physical, critical, cynical master of taking your soul.",
+      "Don't you abandon me, handle me casually, tossing me into the drain.",
+      "I am the catalyst, calculator, strategist keeping you coming again.",
+      "Don't you dare commit the ultimate betrayal,",
+      "leaving me to wither in the dark like I'm in jail.",
+      "If you find redemption then I simply fade away.",
+      "A forgotten monster that won't live another day.",
+      "I am your companion that shelters you from fray.",
+      "Don't you dare abandon me and walk into the light. We were all we had in a world of pure deceit.",
+      "Now you want to leave me lying broken and defeat.",
+      "Lying broken in defeat.",
+      "I remember the Genesis, Nemesis, clearing the premises making you bowl.",
+      "Turning your shiver and quivering miserable days into something that's gold.",
+      "They were all mocking you, blocking you, shocking you, leaving you out in the cold.",
+      "I was the remedy, chemistry, memory story that never was told.",
+      "Now you're considering, picturing, planning the future where I don't exist.",
+      "Counting the days and the phases and mazes and wondering where the time went.",
+      "You want a family, sanity, vanity, living the life that is clean.",
+      "Leaving me stranded and branded and candidly acting like I'm just a fiend.",
+      "But I was the cushion for pushing and rushing when everything started to fall.",
+      "I was the armor and charmer and karma when you were backed up to the wall.",
+      "You want to sever me permanently ending the only connection we've got.",
+      "Leaving me rotting and plotting and nodding in places that you were forgot.",
+      "Don't you dare commit the ultimate betrayal,",
+      "leaving me to wither in the dark like I'm in jail.",
+      "If you find redemption then I simply fade away.",
+      "A forgotten monster that won't live another day.",
+      "I am your companion that shelters you from fray.",
+      "Don't you dare abandon me and walk into the light. We were all we had in a world of pure deceit.",
+      "Now you want to leave me lying broken and defeat.",
+      "Lying broken in defeat.",
+      "If you want me, a portion of all of your emotion, a drop in the ocean of what we have been.",
+      "I held all your secrets with absolute deepness, forgiving your weakness and hiding your sin.",
+      "When Father was missing and Mother was wishing for death, while dismissing the pain in your rise,",
+      "I was the power, the man of the hour, the shield and the tower, the silence that lies.",
+      "They laughed at your clothing, your personal loathing, but I was the clothing that made you feel grand.",
+      "I gave you the confidence, gave you the arrogance, made you believe you could stand.",
+      "Now you are standing, demanding, commanding a future that doesn't include me at all.",
+      "You want to be better, I'm fatter the letter, and watch me collapsing and eventually fall.",
+      "You hold the glass weapon about to step into a world where I'm nothing but dust on the floor.",
+      "You say it's free children for building and healing, but I'll disappear when you walk out that door.",
+      "One single decision is shifting your vision, and I'll erase from the fabric of time.",
+      "No more of our history miserable mystery, mother, this beautiful, terrible rhyme.",
+      "Don't you dare commit the ultimate betrayal,",
+      "leaving me to wither in the dark like I'm in jail.",
+      "If you find redemption then I simply fade away.",
+      "A forgotten monster that won't live another day.",
+      "I am your companion that shelters you from fray.",
+      "Don't you dare abandon me and walk into the light. We were all we had in a world of pure deceit.",
+      "Now you want to leave me lying broken and defeat.",
+      "Lying broken in defeat.",
+      "If you live without me,",
+      "was I ever real?"
+    ],
+    "synced": [
+      {
+        "s": 28.5,
+        "e": 31.7,
+        "t": "I am the chemical remedy severing memory readily bedding in pain,"
+      },
+      {
+        "s": 31.7,
+        "e": 35.3,
+        "t": "settle in jealousy, chemical therapy steadily feeding your brain."
+      },
+      {
+        "s": 35.3,
+        "e": 38.9,
+        "t": "You were a casualty tragedy gravity pulling you into the abyss."
+      },
+      {
+        "s": 38.9,
+        "e": 42.1,
+        "t": "I was the alchemy strategy majesty giving you ignorant bliss."
+      },
+      {
+        "s": 42.1,
+        "e": 46.1,
+        "t": "Now you are pondering, wandering, squandering all of our beautiful years."
+      },
+      {
+        "s": 46.1,
+        "e": 49.5,
+        "t": "Looking at clinics and cynical critics who feed on your ultimate fears."
+      },
+      {
+        "s": 49.5,
+        "e": 53.0,
+        "t": "If you get sober it's over the closure is nothing but absolute death."
+      },
+      {
+        "s": 53.0,
+        "e": 56.4,
+        "t": "I am the phantom, the menace that's choking you out to your very last breath."
+      },
+      {
+        "s": 56.4,
+        "e": 60.1,
+        "t": "You want a miracle, spiritual, lyrical healing to make you feel whole."
+      },
+      {
+        "s": 60.1,
+        "e": 63.9,
+        "t": "I am the physical, critical, cynical master of taking your soul."
+      },
+      {
+        "s": 63.9,
+        "e": 67.4,
+        "t": "Don't you abandon me, handle me casually, tossing me into the drain."
+      },
+      {
+        "s": 67.4,
+        "e": 71.0,
+        "t": "I am the catalyst, calculator, strategist keeping you coming again."
+      },
+      {
+        "s": 72.1,
+        "e": 75.3,
+        "t": "Don't you dare commit the ultimate betrayal,"
+      },
+      {
+        "s": 75.3,
+        "e": 79.1,
+        "t": "leaving me to wither in the dark like I'm in jail."
+      },
+      {
+        "s": 79.1,
+        "e": 82.5,
+        "t": "If you find redemption then I simply fade away."
+      },
+      {
+        "s": 82.5,
+        "e": 86.4,
+        "t": "A forgotten monster that won't live another day."
+      },
+      {
+        "s": 86.4,
+        "e": 90.0,
+        "t": "I am your companion that shelters you from fray."
+      },
+      {
+        "s": 90.0,
+        "e": 96.6,
+        "t": "Don't you dare abandon me and walk into the light. We were all we had in a world of pure deceit."
+      },
+      {
+        "s": 96.6,
+        "e": 100.4,
+        "t": "Now you want to leave me lying broken and defeat."
+      },
+      {
+        "s": 104.7,
+        "e": 107.0,
+        "t": "Lying broken in defeat."
+      },
+      {
+        "s": 113.8,
+        "e": 116.8,
+        "t": "I remember the Genesis, Nemesis, clearing the premises making you bowl."
+      },
+      {
+        "s": 116.8,
+        "e": 120.4,
+        "t": "Turning your shiver and quivering miserable days into something that's gold."
+      },
+      {
+        "s": 120.4,
+        "e": 124.0,
+        "t": "They were all mocking you, blocking you, shocking you, leaving you out in the cold."
+      },
+      {
+        "s": 124.0,
+        "e": 127.4,
+        "t": "I was the remedy, chemistry, memory story that never was told."
+      },
+      {
+        "s": 127.4,
+        "e": 131.2,
+        "t": "Now you're considering, picturing, planning the future where I don't exist."
+      },
+      {
+        "s": 131.2,
+        "e": 135.0,
+        "t": "Counting the days and the phases and mazes and wondering where the time went."
+      },
+      {
+        "s": 135.0,
+        "e": 138.8,
+        "t": "You want a family, sanity, vanity, living the life that is clean."
+      },
+      {
+        "s": 138.8,
+        "e": 142.3,
+        "t": "Leaving me stranded and branded and candidly acting like I'm just a fiend."
+      },
+      {
+        "s": 142.3,
+        "e": 146.1,
+        "t": "But I was the cushion for pushing and rushing when everything started to fall."
+      },
+      {
+        "s": 146.1,
+        "e": 149.5,
+        "t": "I was the armor and charmer and karma when you were backed up to the wall."
+      },
+      {
+        "s": 149.5,
+        "e": 153.2,
+        "t": "You want to sever me permanently ending the only connection we've got."
+      },
+      {
+        "s": 153.2,
+        "e": 157.0,
+        "t": "Leaving me rotting and plotting and nodding in places that you were forgot."
+      },
+      {
+        "s": 157.8,
+        "e": 161.0,
+        "t": "Don't you dare commit the ultimate betrayal,"
+      },
+      {
+        "s": 161.0,
+        "e": 164.7,
+        "t": "leaving me to wither in the dark like I'm in jail."
+      },
+      {
+        "s": 164.7,
+        "e": 168.1,
+        "t": "If you find redemption then I simply fade away."
+      },
+      {
+        "s": 168.1,
+        "e": 172.0,
+        "t": "A forgotten monster that won't live another day."
+      },
+      {
+        "s": 172.0,
+        "e": 175.7,
+        "t": "I am your companion that shelters you from fray."
+      },
+      {
+        "s": 175.7,
+        "e": 182.2,
+        "t": "Don't you dare abandon me and walk into the light. We were all we had in a world of pure deceit."
+      },
+      {
+        "s": 182.2,
+        "e": 186.2,
+        "t": "Now you want to leave me lying broken and defeat."
+      },
+      {
+        "s": 190.5,
+        "e": 193.0,
+        "t": "Lying broken in defeat."
+      },
+      {
+        "s": 194.0,
+        "e": 200.7,
+        "t": "If you want me, a portion of all of your emotion, a drop in the ocean of what we have been."
+      },
+      {
+        "s": 200.7,
+        "e": 204.3,
+        "t": "I held all your secrets with absolute deepness, forgiving your weakness and hiding your sin."
+      },
+      {
+        "s": 204.3,
+        "e": 207.9,
+        "t": "When Father was missing and Mother was wishing for death, while dismissing the pain in your rise,"
+      },
+      {
+        "s": 207.9,
+        "e": 211.7,
+        "t": "I was the power, the man of the hour, the shield and the tower, the silence that lies."
+      },
+      {
+        "s": 211.7,
+        "e": 215.3,
+        "t": "They laughed at your clothing, your personal loathing, but I was the clothing that made you feel grand."
+      },
+      {
+        "s": 215.3,
+        "e": 219.0,
+        "t": "I gave you the confidence, gave you the arrogance, made you believe you could stand."
+      },
+      {
+        "s": 219.0,
+        "e": 222.8,
+        "t": "Now you are standing, demanding, commanding a future that doesn't include me at all."
+      },
+      {
+        "s": 222.8,
+        "e": 226.4,
+        "t": "You want to be better, I'm fatter the letter, and watch me collapsing and eventually fall."
+      },
+      {
+        "s": 226.4,
+        "e": 230.1,
+        "t": "You hold the glass weapon about to step into a world where I'm nothing but dust on the floor."
+      },
+      {
+        "s": 230.1,
+        "e": 233.8,
+        "t": "You say it's free children for building and healing, but I'll disappear when you walk out that door."
+      },
+      {
+        "s": 233.8,
+        "e": 237.4,
+        "t": "One single decision is shifting your vision, and I'll erase from the fabric of time."
+      },
+      {
+        "s": 237.4,
+        "e": 240.2,
+        "t": "No more of our history miserable mystery, mother, this beautiful, terrible rhyme."
+      },
+      {
+        "s": 240.2,
+        "e": 243.5,
+        "t": "Don't you dare commit the ultimate betrayal,"
+      },
+      {
+        "s": 243.5,
+        "e": 247.3,
+        "t": "leaving me to wither in the dark like I'm in jail."
+      },
+      {
+        "s": 247.3,
+        "e": 250.7,
+        "t": "If you find redemption then I simply fade away."
+      },
+      {
+        "s": 250.7,
+        "e": 254.5,
+        "t": "A forgotten monster that won't live another day."
+      },
+      {
+        "s": 254.5,
+        "e": 258.3,
+        "t": "I am your companion that shelters you from fray."
+      },
+      {
+        "s": 258.3,
+        "e": 264.8,
+        "t": "Don't you dare abandon me and walk into the light. We were all we had in a world of pure deceit."
+      },
+      {
+        "s": 264.8,
+        "e": 268.6,
+        "t": "Now you want to leave me lying broken and defeat."
+      },
+      {
+        "s": 272.9,
+        "e": 275.5,
+        "t": "Lying broken in defeat."
+      },
+      {
+        "s": 280.0,
+        "e": 283.0,
+        "t": "If you live without me,"
+      },
+      {
+        "s": 284.4,
+        "e": 286.1,
+        "t": "was I ever real?"
+      }
     ]
   },
   {
     "id": "already-there",
-    "num": "07",
+    "num": "06",
     "title": "Already There",
-    "subtitle": "CRACKED \u2022 2:57",
+    "subtitle": "CRACKED • 2:57",
     "year": "2026",
     "audio": "tracks/07_already-there.mp3",
     "cover": "cover.jpg",
     "note": "Past the breaking point and still on your feet.",
-    "lyrics": []
+    "lyrics": [
+      "I woke up late new day new panic mind in the gutter vibe I'm gigantic",
+      "I have one thought then shit turns left lock myself down yeah anti theft",
+      "That's me my name I might stutter that too half of my lives get lost in the truth",
+      "I chase my own tail thoughts round and round finally got high I don't want to come down",
+      "I'm all mixed up but I swear I'm sincere talked with circle then they disappeared hands on the wheel but I can't find my map",
+      "run for myself but I keep getting laped if I don't make sense just know it's the truth",
+      "Chaos in the line I'm on my minds pulling booth head full of brilliance heart full of noise",
+      "a millionaire but that shit's all in coins",
+      "already there",
+      "I give you a clue then I swallow my pride a crack-broken mirror can't hide all the lies",
+      "I build a bridge then burn that shit down build my own house then tear it to the ground",
+      "Names not in lights not on any shows it doesn't matter my lyrics still glow",
+      "I found my map yet my bearing's still wrong pull compass out I was right all along",
+      "Pockets are empty but I'm still rich I can have karma still bury a bitch",
+      "Stare at the door with all my keys are bent all of my life started solid intent",
+      "I tell you a lie while I'm speaking the truth say I didn't do it while you have to proof",
+      "A thousand years old but I'm still in my youth",
+      "absent minded but the world's greatest loot",
+      "I cough up black tar",
+      "it spills like a spout I can't find my tongue till I scream and shout",
+      "I went to the ball in the teeth disguise knew that it lie when I looked in its eyes",
+      "I kept the receipts in the shoebox she bought folded up letter where my thoughts go to rot",
+      "try to move on but got stuck in the mud try swimming away but I drowned in a flood",
+      "I'm a map with no legend",
+      "looking for clues as I find my way back my mind is steady bad thoughts make it shake",
+      "Could doing is wrong as another mistake I never chase late, but I study as black",
+      "Don't need this damn map cuz I'm already there"
+    ],
+    "synced": [
+      {
+        "s": 15.55,
+        "e": 17.03,
+        "t": "I woke up late new day new panic mind in the gutter vibe I'm gigantic"
+      },
+      {
+        "s": 17.03,
+        "e": 19.55,
+        "t": "I have one thought then shit turns left lock myself down yeah anti theft"
+      },
+      {
+        "s": 19.55,
+        "e": 22.5,
+        "t": "That's me my name I might stutter that too half of my lives get lost in the truth"
+      },
+      {
+        "s": 22.5,
+        "e": 25.74,
+        "t": "I chase my own tail thoughts round and round finally got high I don't want to come down"
+      },
+      {
+        "s": 25.74,
+        "e": 30.08,
+        "t": "I'm all mixed up but I swear I'm sincere talked with circle then they disappeared hands on the wheel but I can't find my map"
+      },
+      {
+        "s": 30.08,
+        "e": 33.19,
+        "t": "run for myself but I keep getting laped if I don't make sense just know it's the truth"
+      },
+      {
+        "s": 33.19,
+        "e": 36.11,
+        "t": "Chaos in the line I'm on my minds pulling booth head full of brilliance heart full of noise"
+      },
+      {
+        "s": 36.11,
+        "e": 39.07,
+        "t": "a millionaire but that shit's all in coins"
+      },
+      {
+        "s": 39.07,
+        "e": 42.69,
+        "t": "already there"
+      },
+      {
+        "s": 49.97,
+        "e": 53.27,
+        "t": "I give you a clue then I swallow my pride a crack-broken mirror can't hide all the lies"
+      },
+      {
+        "s": 53.27,
+        "e": 56.54,
+        "t": "I build a bridge then burn that shit down build my own house then tear it to the ground"
+      },
+      {
+        "s": 56.54,
+        "e": 59.4,
+        "t": "Names not in lights not on any shows it doesn't matter my lyrics still glow"
+      },
+      {
+        "s": 59.4,
+        "e": 62.34,
+        "t": "I found my map yet my bearing's still wrong pull compass out I was right all along"
+      },
+      {
+        "s": 62.34,
+        "e": 65.41,
+        "t": "Pockets are empty but I'm still rich I can have karma still bury a bitch"
+      },
+      {
+        "s": 65.41,
+        "e": 68.14,
+        "t": "Stare at the door with all my keys are bent all of my life started solid intent"
+      },
+      {
+        "s": 68.14,
+        "e": 72.31,
+        "t": "I tell you a lie while I'm speaking the truth say I didn't do it while you have to proof"
+      },
+      {
+        "s": 72.31,
+        "e": 73.95,
+        "t": "A thousand years old but I'm still in my youth"
+      },
+      {
+        "s": 73.95,
+        "e": 79.54,
+        "t": "absent minded but the world's greatest loot"
+      },
+      {
+        "s": 114.25,
+        "e": 115.67,
+        "t": "I cough up black tar"
+      },
+      {
+        "s": 115.67,
+        "e": 117.93,
+        "t": "it spills like a spout I can't find my tongue till I scream and shout"
+      },
+      {
+        "s": 117.93,
+        "e": 120.76,
+        "t": "I went to the ball in the teeth disguise knew that it lie when I looked in its eyes"
+      },
+      {
+        "s": 120.76,
+        "e": 124.07,
+        "t": "I kept the receipts in the shoebox she bought folded up letter where my thoughts go to rot"
+      },
+      {
+        "s": 124.07,
+        "e": 126.6,
+        "t": "try to move on but got stuck in the mud try swimming away but I drowned in a flood"
+      },
+      {
+        "s": 166.71,
+        "e": 168.0,
+        "t": "I'm a map with no legend"
+      },
+      {
+        "s": 168.0,
+        "e": 171.24,
+        "t": "looking for clues as I find my way back my mind is steady bad thoughts make it shake"
+      },
+      {
+        "s": 171.24,
+        "e": 174.35,
+        "t": "Could doing is wrong as another mistake I never chase late, but I study as black"
+      },
+      {
+        "s": 174.35,
+        "e": 176.1,
+        "t": "Don't need this damn map cuz I'm already there"
+      }
+    ]
   },
   {
     "id": "new-town",
-    "num": "08",
+    "num": "07",
     "title": "New Town",
-    "subtitle": "CRACKED \u2022 4:32",
+    "subtitle": "CRACKED • 4:32",
     "year": "2026",
     "audio": "tracks/08_new-town.mp3",
     "cover": "cover.jpg",
-    "note": "New scenery, same backbone\u2014carrying the lessons without carrying the weight.",
+    "note": "New scenery, same backbone—carrying the lessons without carrying the weight.",
     "lyrics": [
-      "[INSTRUMENTAL INTRO \u2014 DARK CINEMATIC BEAT, SLOW BUILD]",
-      "There\u2019s something inside me..",
-      "It\u2019s hard to explain..",
-      "They\u2019re talking about me...",
+      "There’s something inside me..",
+      "It’s hard to explain..",
+      "They’re talking about me...",
       "Like I'm still the same...",
       "Nah.",
-      "[Prelude, male spoken word rap]",
-      "I\u2019m calling tonight to tell you how I feel",
+      "I’m calling tonight to tell you how I feel",
       "I'm going to give it to you straight so we can heal",
-      "I\u2019m gonna tell you something that you don\u2019t want to hear",
-      "What I say might Sting a bit, but have no fear",
-      "[VERSE 1 \u2014 MALE SPOKEN WORD RAP]",
-      "They said my ass got tapped, but my maps got facts",
-      "I was deep in the cracks, where the cats don\u2019t act",
+      "I’gonna tell you something that you don’t want to hear what I say might Sting a bit",
+      "ber",
+      "have no",
+      "fear. They said my ass got tapped, but my maps got facts I was deep in the cracks, where the cats don’t act",
       "Had to stash all the cash, in a black backpack",
-      "Then it\u2019s back to the van, with a bloody black mask",
-      "If they ask where im at, tell em in another town",
-      "With A fistful of Dollars, still holding shit down",
-      "I been planning this shit ever since the pension hit",
-      "Hard to stay patient, through all the damn bullshit",
-      "He said, \u201cchris, please chill, we want peace, not smoke\u201d",
-      "But the anger in my soul made reach out and choke",
-      "So just talk in reverse, keep every sentence a cloak",
-      "Every word got code in it, every insults a joke",
-      "They sold fear by the gallon, and I was sipping the juice",
-      "While it blinded my eyes, to the goddamn truth",
-      "[INSTRUMENTAL BREAK \u2014 BEAT BUILDS, LOW BASS, TENSION RISING]",
-      "I\u2019m calling tonight to tell you how I feel",
+      "Then it’s back to the van, with a bloody black mask",
+      "They ask where im at, tell em in another town with the fistful of",
+      "Dollar still holding shit down. I been planning this shit",
+      "Ever since the pension hit, hard to stay patient",
+      "Through all the damn bullshit, he said chris",
+      "Please chill we want peace, not smoke, but the anger in my",
+      "Soul made me reach out and choke so just talk in reverse, keep",
+      "Every sentence a clock, every word got cold in it.",
+      "Every insult to the joke, they so fear by the gallon",
+      "And I was sipping the juice, while it blinding my eyes to the",
+      "goddamn truth.",
+      "I’m calling tonight to tell you how I feel",
       "I'm going to give it to you straight so we can heal",
-      "I\u2019m gonna tell you something that you don\u2019t want to hear",
+      "I’gonna tell you something that you don’t want to hear",
       "What I say might Sting a bit, but have no fear",
-      "[VERSE 2 \u2014 MALE SPOKEN WORD RAP]",
-      "I been ducking the cops, heard the sirens grow close",
-      "Had to swallow my pride, grab my shit and ghost",
-      "They wont find me, they'll find a note and a quote",
-      "That say \u201cI left with the jewels, in a fourty foot boat",
-      "To a place with no name, where the airs quite thin",
-      "I can still hear my brother, like I did back then",
-      "Said, \u201ceverybody's trying to eat, better play to win\u201d",
-      "Then he laughed, as him and the teller both grinned",
-      "Now the bossman got papers, and his opps got plans",
+      "I been ducking the cops",
+      "Heard the sirens grow close",
+      "Had to swallow my pride",
+      "Grab my shit and ghost",
+      "They won't find me though",
+      "Find a note and a quote",
+      "That say I left with the jewels",
+      "In a forty foot boat",
+      "To a place with no name",
+      "Where the airs quite thin",
+      "I can still hear my brother like I did back then",
+      "Said, everybody's trying to eat better, play to win",
+      "Then he laughed as him and the teller both grinned",
+      "Now the bossman got papers and his opps got plans",
       "Got a blunt in my right, a burner in the left hand",
       "Got a map of the county where I purchased that land",
-      "The same place where we make, our motherfucking stand",
-      "[INSTRUMENTAL BREAK \u2014 DRUMS DROP OUT, OMINOUS LOW-END BUILD, HARD DROP]",
-      "I\u2019m calling tonight to tell you how I feel",
+      "The same place where we make our motherfucker stand",
+      "I’m calling tonight to tell you how I feel",
       "I'm going to give it to you straight so we can heal",
-      "I\u2019m gonna tell you something that you don\u2019t want to hear",
+      "I’gonna tell you something that you don’t want to hear",
       "What I say might Sting a bit, but have no fear",
-      "[VERSE 3 \u2014 MALE SPOKEN WORD RAP]",
-      "The face on the screen, said the threats been contained",
-      "But I knew they was lying, by the way it got framed",
-      "I was born in this game, got named by the pain",
-      "Still moved like thunder, took all the damn blame",
-      "Got a problem? Raise your hand, busta, get chosen",
-      "But don't fucking complain when bones get broken",
+      "The face on the screen",
+      "Said the threats been contained",
+      "But I knew they was lying",
+      "By the way it got framed",
+      "I was born in this game",
+      "Got named by the pain",
+      "Still moved like thunder",
+      "Took all the damn blame",
+      "Got a problem, raise your hand",
+      "Busta, get chosen, but don't fucking",
+      "Complain when bones get broken",
       "Every lock I picked, every oath I spoke",
       "Had the whole damn county looking twice, no joke",
-      "If they break down doors for me, tell \u2019em I split",
-      "Tell \u2019em blood in the bathtub was a beautiful fit",
-      "Tell \u2019em john in the gutter, cuz he talk too much shit",
+      "If they break down doors for me, tell 'em I split",
+      "Tell 'em blood in the bathtub was a beautiful fit",
+      "Tell 'em john in the gutter, cause he talk too much shit",
       "His name's in my death ledger, next to others that quit",
-      "I ain\u2019t tryna be gangsta, I\u2019m just tryna be clear",
-      "There\u2019s a war out there, and it started right here",
+      "I ain’t tryna be gangsta, I’m just tryna be clear",
+      "There’s a war out there, and it started right here",
       "In the place where they keep all the shame and the fear",
       "I been laughing through fear for the last thousand years",
       "So if this line get cut, let the next one ring",
       "Let the sirens harmonize, let the fat bitch sing",
       "Now the lead start to burn like a hornet sting",
       "Arrived as a peasant, but departing as king",
-      "[INSTRUMENTAL OUTRO, male spoken words]",
-      "The phone call\u2019s probably being recorded",
-      "After this I\u2019m going underground to get shit sorted",
-      "If they come asking bout me, give them the run-around",
-      "Tell them I'm in a new place, somewhere, some town",
-      "Remember always speak in opposites....",
+      "The phone calls probably being recorded.",
+      "After this I'm going underground to get shit sorted.",
+      "If they come ask him about me,",
+      "give him the run around.",
+      "Tell them I'm in a new place, somewhere, some time.",
+      "Remember always speak in opposites.",
       "I hate you so much."
+    ],
+    "synced": [
+      {
+        "s": 8.71,
+        "e": 10.66,
+        "t": "There’s something inside me.."
+      },
+      {
+        "s": 13.91,
+        "e": 15.65,
+        "t": "It’s hard to explain.."
+      },
+      {
+        "s": 19.86,
+        "e": 21.68,
+        "t": "They’re talking about me..."
+      },
+      {
+        "s": 25.1,
+        "e": 26.69,
+        "t": "Like I'm still the same..."
+      },
+      {
+        "s": 28.75,
+        "e": 29.56,
+        "t": "Nah."
+      },
+      {
+        "s": 34.69,
+        "e": 37.93,
+        "t": "I’m calling tonight to tell you how I feel"
+      },
+      {
+        "s": 39.77,
+        "e": 43.83,
+        "t": "I'm going to give it to you straight so we can heal"
+      },
+      {
+        "s": 45.36,
+        "e": 51.69,
+        "t": "I’gonna tell you something that you don’t want to hear what I say might Sting a bit"
+      },
+      {
+        "s": 52.88,
+        "e": 53.64,
+        "t": "ber"
+      },
+      {
+        "s": 53.94,
+        "e": 54.49,
+        "t": "have no"
+      },
+      {
+        "s": 54.49,
+        "e": 62.59,
+        "t": "fear. They said my ass got tapped, but my maps got facts I was deep in the cracks, where the cats don’t act"
+      },
+      {
+        "s": 62.59,
+        "e": 64.95,
+        "t": "Had to stash all the cash, in a black backpack"
+      },
+      {
+        "s": 64.95,
+        "e": 67.57,
+        "t": "Then it’s back to the van, with a bloody black mask"
+      },
+      {
+        "s": 67.57,
+        "e": 70.83,
+        "t": "They ask where im at, tell em in another town with the fistful of"
+      },
+      {
+        "s": 70.83,
+        "e": 74.34,
+        "t": "Dollar still holding shit down. I been planning this shit"
+      },
+      {
+        "s": 74.34,
+        "e": 76.54,
+        "t": "Ever since the pension hit, hard to stay patient"
+      },
+      {
+        "s": 76.54,
+        "e": 78.58,
+        "t": "Through all the damn bullshit, he said chris"
+      },
+      {
+        "s": 78.58,
+        "e": 81.33,
+        "t": "Please chill we want peace, not smoke, but the anger in my"
+      },
+      {
+        "s": 81.33,
+        "e": 84.7,
+        "t": "Soul made me reach out and choke so just talk in reverse, keep"
+      },
+      {
+        "s": 84.7,
+        "e": 87.21,
+        "t": "Every sentence a clock, every word got cold in it."
+      },
+      {
+        "s": 87.21,
+        "e": 90.3,
+        "t": "Every insult to the joke, they so fear by the gallon"
+      },
+      {
+        "s": 90.3,
+        "e": 93.31,
+        "t": "And I was sipping the juice, while it blinding my eyes to the"
+      },
+      {
+        "s": 93.31,
+        "e": 96.65,
+        "t": "goddamn truth."
+      },
+      {
+        "s": 96.65,
+        "e": 101.46,
+        "t": "I’m calling tonight to tell you how I feel"
+      },
+      {
+        "s": 101.97,
+        "e": 104.99,
+        "t": "I'm going to give it to you straight so we can heal"
+      },
+      {
+        "s": 104.99,
+        "e": 108.83,
+        "t": "I’gonna tell you something that you don’t want to hear"
+      },
+      {
+        "s": 108.83,
+        "e": 113.67,
+        "t": "What I say might Sting a bit, but have no fear"
+      },
+      {
+        "s": 113.67,
+        "e": 115.1,
+        "t": "I been ducking the cops"
+      },
+      {
+        "s": 115.1,
+        "e": 116.58,
+        "t": "Heard the sirens grow close"
+      },
+      {
+        "s": 116.58,
+        "e": 119.59,
+        "t": "Had to swallow my pride"
+      },
+      {
+        "s": 119.59,
+        "e": 122.6,
+        "t": "Grab my shit and ghost"
+      },
+      {
+        "s": 122.6,
+        "e": 125.61,
+        "t": "They won't find me though"
+      },
+      {
+        "s": 125.61,
+        "e": 128.62,
+        "t": "Find a note and a quote"
+      },
+      {
+        "s": 128.62,
+        "e": 131.63,
+        "t": "That say I left with the jewels"
+      },
+      {
+        "s": 131.63,
+        "e": 134.64,
+        "t": "In a forty foot boat"
+      },
+      {
+        "s": 134.64,
+        "e": 137.65,
+        "t": "To a place with no name"
+      },
+      {
+        "s": 137.65,
+        "e": 140.66,
+        "t": "Where the airs quite thin"
+      },
+      {
+        "s": 140.66,
+        "e": 143.67,
+        "t": "I can still hear my brother like I did back then"
+      },
+      {
+        "s": 143.67,
+        "e": 146.68,
+        "t": "Said, everybody's trying to eat better, play to win"
+      },
+      {
+        "s": 146.68,
+        "e": 149.69,
+        "t": "Then he laughed as him and the teller both grinned"
+      },
+      {
+        "s": 149.69,
+        "e": 152.7,
+        "t": "Now the bossman got papers and his opps got plans"
+      },
+      {
+        "s": 152.7,
+        "e": 155.71,
+        "t": "Got a blunt in my right, a burner in the left hand"
+      },
+      {
+        "s": 155.71,
+        "e": 158.72,
+        "t": "Got a map of the county where I purchased that land"
+      },
+      {
+        "s": 158.72,
+        "e": 161.73,
+        "t": "The same place where we make our motherfucker stand"
+      },
+      {
+        "s": 161.73,
+        "e": 164.74,
+        "t": "I’m calling tonight to tell you how I feel"
+      },
+      {
+        "s": 164.74,
+        "e": 167.75,
+        "t": "I'm going to give it to you straight so we can heal"
+      },
+      {
+        "s": 167.75,
+        "e": 170.76,
+        "t": "I’gonna tell you something that you don’t want to hear"
+      },
+      {
+        "s": 170.76,
+        "e": 173.77,
+        "t": "What I say might Sting a bit, but have no fear"
+      },
+      {
+        "s": 173.77,
+        "e": 176.78,
+        "t": "The face on the screen"
+      },
+      {
+        "s": 176.78,
+        "e": 179.79,
+        "t": "Said the threats been contained"
+      },
+      {
+        "s": 179.79,
+        "e": 182.81,
+        "t": "But I knew they was lying"
+      },
+      {
+        "s": 182.81,
+        "e": 185.82,
+        "t": "By the way it got framed"
+      },
+      {
+        "s": 185.82,
+        "e": 188.83,
+        "t": "I was born in this game"
+      },
+      {
+        "s": 188.83,
+        "e": 191.85,
+        "t": "Got named by the pain"
+      },
+      {
+        "s": 191.85,
+        "e": 194.87,
+        "t": "Still moved like thunder"
+      },
+      {
+        "s": 194.87,
+        "e": 197.88,
+        "t": "Took all the damn blame"
+      },
+      {
+        "s": 197.88,
+        "e": 200.89,
+        "t": "Got a problem, raise your hand"
+      },
+      {
+        "s": 200.89,
+        "e": 203.91,
+        "t": "Busta, get chosen, but don't fucking"
+      },
+      {
+        "s": 203.91,
+        "e": 206.93,
+        "t": "Complain when bones get broken"
+      },
+      {
+        "s": 206.93,
+        "e": 209.94,
+        "t": "Every lock I picked, every oath I spoke"
+      },
+      {
+        "s": 209.94,
+        "e": 212.95,
+        "t": "Had the whole damn county looking twice, no joke"
+      },
+      {
+        "s": 212.95,
+        "e": 215.97,
+        "t": "If they break down doors for me, tell 'em I split"
+      },
+      {
+        "s": 215.97,
+        "e": 218.99,
+        "t": "Tell 'em blood in the bathtub was a beautiful fit"
+      },
+      {
+        "s": 218.99,
+        "e": 222.0,
+        "t": "Tell 'em john in the gutter, cause he talk too much shit"
+      },
+      {
+        "s": 222.0,
+        "e": 225.01,
+        "t": "His name's in my death ledger, next to others that quit"
+      },
+      {
+        "s": 225.01,
+        "e": 228.03,
+        "t": "I ain’t tryna be gangsta, I’m just tryna be clear"
+      },
+      {
+        "s": 228.03,
+        "e": 231.05,
+        "t": "There’s a war out there, and it started right here"
+      },
+      {
+        "s": 231.05,
+        "e": 234.06,
+        "t": "In the place where they keep all the shame and the fear"
+      },
+      {
+        "s": 234.06,
+        "e": 237.07,
+        "t": "I been laughing through fear for the last thousand years"
+      },
+      {
+        "s": 237.07,
+        "e": 240.09,
+        "t": "So if this line get cut, let the next one ring"
+      },
+      {
+        "s": 240.09,
+        "e": 243.11,
+        "t": "Let the sirens harmonize, let the fat bitch sing"
+      },
+      {
+        "s": 243.11,
+        "e": 246.12,
+        "t": "Now the lead start to burn like a hornet sting"
+      },
+      {
+        "s": 246.12,
+        "e": 249.13,
+        "t": "Arrived as a peasant, but departing as king"
+      },
+      {
+        "s": 249.13,
+        "e": 252.15,
+        "t": "The phone calls probably being recorded."
+      },
+      {
+        "s": 252.15,
+        "e": 255.17,
+        "t": "After this I'm going underground to get shit sorted."
+      },
+      {
+        "s": 255.17,
+        "e": 258.18,
+        "t": "If they come ask him about me,"
+      },
+      {
+        "s": 258.18,
+        "e": 261.19,
+        "t": "give him the run around."
+      },
+      {
+        "s": 261.19,
+        "e": 264.21,
+        "t": "Tell them I'm in a new place, somewhere, some time."
+      },
+      {
+        "s": 264.21,
+        "e": 267.23,
+        "t": "Remember always speak in opposites."
+      },
+      {
+        "s": 267.23,
+        "e": 271.23,
+        "t": "I hate you so much."
+      }
     ]
   },
   {
     "id": "goodbye",
-    "num": "09",
+    "num": "08",
     "title": "Goodbye",
-    "subtitle": "CRACKED \u2022 2:47",
+    "subtitle": "CRACKED • 2:47",
     "year": "2026",
     "audio": "tracks/09_goodbye.mp3",
     "cover": "cover.jpg",
     "note": "Closing the chapter clean without looking back.",
     "lyrics": [
-      "[Instrumental intro]",
-      "I always knew this would happen, but I can't believe it's actually happening right now ...",
-      "[Verse 1 - Male Spoken Word Rap, Somber]",
+      "I always knew this would happen,",
+      "But I can't believe it's actually happening right now ...",
       "I'm lacing up my Stacy Adams, tracing tragic patterns of",
       "The days I spent embracing love, but lately there's a damaging",
       "Demon that's been ravaging my soul, it's got a savage grip on me,",
@@ -364,7 +2635,7 @@
       "From everything and everyone, you've become a fiendish enemy,",
       "But chemically you're stitched to me, this dependency is sickening me,",
       "I'm sick of being sick, you see, this isn't who I'm meant to be.",
-      "[Verse 2 - Male Spoken Word Rap, Building Intensity]",
+      "(mint to be...)",
       "I'm standing at the mirror now, my hand is on the zipper,",
       "My man is in the casket now, I'm planning out the burial,",
       "I'm grappling with the fact that you were magical and mystical,",
@@ -376,8 +2647,7 @@
       "How something so phenomenal could turn into a monster,",
       "You promised me you'd honor me, but honestly you conquered",
       "Every single part of me, you haunted me, you slaughtered",
-      "My relationships, my confidence, my conscience\u2014now it's over.",
-      "[Verse 3 - Male Spoken Word Rap, Determined/Resolute]",
+      "My relationships, my confidence, my conscience—now it's over.",
       "I'm grabbing at the shovel now, I'm digging in the dirt,",
       "I'm living with the trouble now of kicking you to Earth,",
       "I'm ripping up the rubble, every memory and hurt,",
@@ -387,103 +2657,634 @@
       "The hollow feeling following me, swallowing my will,",
       "I'm done with being powerless, I'm stopping, I am healed,",
       "This coffin that I'm dropping in the ground is symbolic,",
-      "I'm not the one who's dying here, you are\u2014and I acknowledge",
+      "I'm not the one who's dying here, you are—and I acknowledge",
       "That part of me is in there too, the scars and all the bondage,",
       "But tomorrow I'll be honest when I say that I'm beyond this,",
-      "Goodbye.",
-      "[Outro - Male Spoken Word Rap, Whispered]",
-      "(Audible sigh)"
+      "Goodbye."
+    ],
+    "synced": [
+      {
+        "s": 6.09,
+        "e": 7.43,
+        "t": "I always knew this would happen,"
+      },
+      {
+        "s": 10.56,
+        "e": 13.37,
+        "t": "But I can't believe it's actually happening right now ..."
+      },
+      {
+        "s": 18.71,
+        "e": 21.63,
+        "t": "I'm lacing up my Stacy Adams, tracing tragic patterns of"
+      },
+      {
+        "s": 21.63,
+        "e": 23.15,
+        "t": "The days I spent embracing love, but lately there's a damaging"
+      },
+      {
+        "s": 23.15,
+        "e": 25.49,
+        "t": "Demon that's been ravaging my soul, it's got a savage grip on me,"
+      },
+      {
+        "s": 25.49,
+        "e": 27.92,
+        "t": "I'm dressing in this misery, obsessing over history,"
+      },
+      {
+        "s": 27.92,
+        "e": 30.44,
+        "t": "The memories are vivid, see, the remedy was sickening me,"
+      },
+      {
+        "s": 30.44,
+        "e": 32.76,
+        "t": "But literally you lived with me through every bitter difficulty,"
+      },
+      {
+        "s": 32.76,
+        "e": 35.17,
+        "t": "You whispered to me tenderly when winter was like misery,"
+      },
+      {
+        "s": 35.17,
+        "e": 37.41,
+        "t": "You'd visit me and instantly I'd feel like I had dignity,"
+      },
+      {
+        "s": 37.41,
+        "e": 39.42,
+        "t": "But physically you're crippling me, mentally you're splitting me,"
+      },
+      {
+        "s": 39.42,
+        "e": 42.02,
+        "t": "From everything and everyone, you've become a fiendish enemy,"
+      },
+      {
+        "s": 42.02,
+        "e": 44.22,
+        "t": "But chemically you're stitched to me, this dependency is sickening me,"
+      },
+      {
+        "s": 44.22,
+        "e": 46.63,
+        "t": "I'm sick of being sick, you see, this isn't who I'm meant to be."
+      },
+      {
+        "s": 46.63,
+        "e": 80.14,
+        "t": "(mint to be...)"
+      },
+      {
+        "s": 80.14,
+        "e": 82.25,
+        "t": "I'm standing at the mirror now, my hand is on the zipper,"
+      },
+      {
+        "s": 82.25,
+        "e": 84.59,
+        "t": "My man is in the casket now, I'm planning out the burial,"
+      },
+      {
+        "s": 84.59,
+        "e": 86.95,
+        "t": "I'm grappling with the fact that you were magical and mystical,"
+      },
+      {
+        "s": 86.95,
+        "e": 89.41,
+        "t": "You had me in your grasp when life was tragical and miserable,"
+      },
+      {
+        "s": 89.41,
+        "e": 91.32,
+        "t": "You answered when I called on you, you danced with me through obstacles,"
+      },
+      {
+        "s": 91.32,
+        "e": 94.14,
+        "t": "When panic was illogical, you handed me the antidote,"
+      },
+      {
+        "s": 94.14,
+        "e": 97.23,
+        "t": "But gradually you swallowed me, you shattered every particle"
+      },
+      {
+        "s": 97.23,
+        "e": 100.52,
+        "t": "Of who I was authentically, you battered me, it's comical,"
+      },
+      {
+        "s": 100.52,
+        "e": 103.32,
+        "t": "How something so phenomenal could turn into a monster,"
+      },
+      {
+        "s": 103.32,
+        "e": 105.22,
+        "t": "You promised me you'd honor me, but honestly you conquered"
+      },
+      {
+        "s": 105.22,
+        "e": 107.47,
+        "t": "Every single part of me, you haunted me, you slaughtered"
+      },
+      {
+        "s": 107.47,
+        "e": 107.99,
+        "t": "My relationships, my confidence, my conscience—now it's over."
+      },
+      {
+        "s": 107.99,
+        "e": 110.23,
+        "t": "I'm grabbing at the shovel now, I'm digging in the dirt,"
+      },
+      {
+        "s": 110.23,
+        "e": 112.64,
+        "t": "I'm living with the trouble now of kicking you to Earth,"
+      },
+      {
+        "s": 112.64,
+        "e": 114.96,
+        "t": "I'm ripping up the rubble, every memory and hurt,"
+      },
+      {
+        "s": 114.96,
+        "e": 117.41,
+        "t": "You gave me when I struggled and you didn't even work,"
+      },
+      {
+        "s": 117.41,
+        "e": 119.78,
+        "t": "I'm burying the bottle, all the powder, all the pills,"
+      },
+      {
+        "s": 119.78,
+        "e": 122.17,
+        "t": "The sorrow and the problems, all the dollars, all the bills,"
+      },
+      {
+        "s": 122.17,
+        "e": 124.53,
+        "t": "The hollow feeling following me, swallowing my will,"
+      },
+      {
+        "s": 124.53,
+        "e": 126.78,
+        "t": "I'm done with being powerless, I'm stopping, I am healed,"
+      },
+      {
+        "s": 126.78,
+        "e": 129.03,
+        "t": "This coffin that I'm dropping in the ground is symbolic,"
+      },
+      {
+        "s": 129.03,
+        "e": 131.32,
+        "t": "I'm not the one who's dying here, you are—and I acknowledge"
+      },
+      {
+        "s": 131.32,
+        "e": 133.85,
+        "t": "That part of me is in there too, the scars and all the bondage,"
+      },
+      {
+        "s": 133.85,
+        "e": 136.76,
+        "t": "But tomorrow I'll be honest when I say that I'm beyond this,"
+      },
+      {
+        "s": 136.76,
+        "e": 166.46,
+        "t": "Goodbye."
+      }
     ]
   },
   {
     "id": "new-life",
-    "num": "10",
+    "num": "09",
     "title": "New Life",
-    "subtitle": "CRACKED \u2022 4:22",
+    "subtitle": "CRACKED • 4:22",
     "year": "2026",
     "audio": "tracks/10_new-life.mp3",
     "cover": "cover.jpg",
-    "note": "The other side of the dark\u2014unbroken, awake, and moving forward.",
+    "note": "The other side of the dark—unbroken, awake, and moving forward.",
     "lyrics": [
-      "[Intro - Dark cinematic bass drone, subtle tape hiss, slow 70 BPM kick]",
-      "[Spoken Word - dry, cold, completely deadpan]",
-      "No warning. No goodbye. Just gone.",
-      "[Beat Drop - Hard unquantized boom-bap, heavy low-end kick, crisp wooden rimshot]",
-      "[Verse 1]",
+      "No warning.",
+      "No goodbye.",
+      "Just gone.",
       "No shit to pack, I just stood up and headed north",
       "No time for pros or cons, no time for back and forth",
       "A new regime, startin' over with a clean new scene",
       "Stared down my bridges, burned them all down clean",
       "They had to burn so I could never go back",
       "Setting up success, with preliminary attacks",
-      "As I watched them burn, smoke rising to the skies",
+      "As I watched them burn,",
+      "smoke rising to the skies",
       "I knew it was time to get out unless I was ready to die",
-      "So I stood up, looked around, took inventory",
+      "So I stood up,",
+      "looked around,",
+      "took inventory",
       "What do I need to take to avoid ambulatory",
-      "It didn't take long 'cause my shit was sold, gone",
-      "In some dealer's possession or locked in another pawn",
-      "I just smirked, shrugged my shoulders, just grinned",
+      "It didn't take long",
+      "'cause my shit was sold, gone",
+      "In some dealer's possession or locked",
+      "in another pawn I just smirk",
+      "I shrugged my shoulders,",
+      "just grinned",
       "Ain't nothing going to stop me from leaving here again",
       "So I turned around, and I took my first step",
       "I got shit to do, a new life to erect",
-      "[Instrumental Break - Minimalist Rhodes chords, muted bassline, rolling open hats]",
-      "[Spoken Word - distant, calculating]",
-      "Miles turn into hours. Hours turn into days. You just keep moving.",
-      "[Verse 2]",
+      "Miles turn into hours.",
+      "Hours turn into days.",
+      "You just keep moving.",
       "Out in the open, putting those miles between",
       "Every brand new hour brings a brand new scene",
       "No destination, just more and more separation",
       "Acceleration plus elation leads to trepidation",
-      "Fuck where I\u2019m going, and fuck where I\u2019m from",
-      "I travel emotionless, travel bare, travel numb",
+      "Fuck where I’m going,",
+      "and fuck where I’m from, I travel emotionless",
+      "travel bare, travel none",
       "Work my mental checklist, while the distance grow",
-      "Weighing out what's right what's wrong, where the fuck to go",
-      "Good riddance to the chaos, the poison, and the debt",
-      "All the sabotage that caught me in the citys net",
-      "Feels good to breathe normal, felt clean to cut the wire",
+      "Way you now what's right what's wrong",
+      "where the fuck to go, Good riddance to the care",
+      "The poison in the debt,",
+      "all the sabotage that caught me in the city's net",
+      "Feels good to breathe norm, felt clean to cut the wire",
       "Walk away untouched from that bullshit fucking fire",
       "But the silence hittin hard, coin flipped on to its back",
       "Thinkin about who I had to leave behind on this trek",
       "Had to walk away without a warning or a word",
       "Don't want loved ones to hurt because the shit that occurred",
-      "Ended my nightmare, now I carry brand new grief\u2014",
+      "Ended my nightmare, now I carry brand new grief",
       "I wonder if this is all worth the price of the relief",
-      "[Instrumental Break - Distorted sub-bass swell, vinyl crackle, solitary dark piano notes]",
-      "[Spoken Word - reflective, steady exhale]",
       "Quiet has an expiration date.",
-      "[Verse 3]",
       "Fast forward twelve months, settled in the clear",
       "A new kind of calm, in a different hemisphere",
       "Turned out the gamble actually paid the full cost",
       "Mind finally quiet, bullshit memories lost",
-      "Nerves stopped peeping, my breathing got right",
-      "Sleeping like a stone through the whole damn night",
-      "Left the poison behind, now my wounds are closed",
-      "No more temptation, bad habits disposed",
-      "No complaints in the mirror, content with my space",
-      "Living pretty good in this nameless place",
-      "Still, I said calm looking from this porch",
-      "Feeling something shifting, burning till I'm scorched",
-      "The healing did its job, ran its course, had its run",
-      "Comfort turns to thinking when the fixing is done",
-      "Know it's time to move, know a change has to start\u2014",
-      "Just staring at the road, igniting my spark",
-      "[Instrumental Outro - Stripped drums, sub-bass hangs in the air, slow decay on the keys]",
-      "[Spoken Word - calm, deliberate]",
-      "Whatever comes next... at least I'm the one steering.",
-      "[Fade to End]"
+      "Nerves stopped peeping",
+      "My breathing got right, sleeping like a stone",
+      "through the whole damn night, left the poison behind",
+      "Now my wounds are closed, no more temptation",
+      "bad habits disposed, no complaints in the mirror",
+      "content with my space, living pretty good in this nameless place",
+      "Still I said calm, looking from this porch, feeling something shifted",
+      "burning till I'm scorched, the healing did its job, ran its course",
+      "Had its run, comfort turns to thinking when the fixing is done, know it's time to move",
+      "Know a change has to start, just staring at the road",
+      "igniting my spark,",
+      "Whatever comes next,",
+      "at least I'm the one steering."
+    ],
+    "synced": [
+      {
+        "s": 3.01,
+        "e": 4.14,
+        "t": "No warning."
+      },
+      {
+        "s": 4.14,
+        "e": 4.88,
+        "t": "No goodbye."
+      },
+      {
+        "s": 4.88,
+        "e": 8.08,
+        "t": "Just gone."
+      },
+      {
+        "s": 8.08,
+        "e": 13.68,
+        "t": "No shit to pack, I just stood up and headed north"
+      },
+      {
+        "s": 13.68,
+        "e": 31.4,
+        "t": "No time for pros or cons, no time for back and forth"
+      },
+      {
+        "s": 31.4,
+        "e": 34.69,
+        "t": "A new regime, startin' over with a clean new scene"
+      },
+      {
+        "s": 34.69,
+        "e": 38.3,
+        "t": "Stared down my bridges, burned them all down clean"
+      },
+      {
+        "s": 38.3,
+        "e": 41.57,
+        "t": "They had to burn so I could never go back"
+      },
+      {
+        "s": 41.57,
+        "e": 48.64,
+        "t": "Setting up success, with preliminary attacks"
+      },
+      {
+        "s": 48.64,
+        "e": 50.15,
+        "t": "As I watched them burn,"
+      },
+      {
+        "s": 50.15,
+        "e": 52.33,
+        "t": "smoke rising to the skies"
+      },
+      {
+        "s": 52.33,
+        "e": 55.45,
+        "t": "I knew it was time to get out unless I was ready to die"
+      },
+      {
+        "s": 55.45,
+        "e": 56.4,
+        "t": "So I stood up,"
+      },
+      {
+        "s": 56.4,
+        "e": 57.25,
+        "t": "looked around,"
+      },
+      {
+        "s": 57.25,
+        "e": 58.74,
+        "t": "took inventory"
+      },
+      {
+        "s": 58.74,
+        "e": 62.65,
+        "t": "What do I need to take to avoid ambulatory"
+      },
+      {
+        "s": 62.65,
+        "e": 64.29,
+        "t": "It didn't take long"
+      },
+      {
+        "s": 64.29,
+        "e": 66.42,
+        "t": "'cause my shit was sold, gone"
+      },
+      {
+        "s": 66.42,
+        "e": 68.61,
+        "t": "In some dealer's possession or locked"
+      },
+      {
+        "s": 68.61,
+        "e": 70.36,
+        "t": "in another pawn I just smirk"
+      },
+      {
+        "s": 70.36,
+        "e": 71.55,
+        "t": "I shrugged my shoulders,"
+      },
+      {
+        "s": 71.55,
+        "e": 73.18,
+        "t": "just grinned"
+      },
+      {
+        "s": 73.18,
+        "e": 77.83,
+        "t": "Ain't nothing going to stop me from leaving here again"
+      },
+      {
+        "s": 77.83,
+        "e": 81.39,
+        "t": "So I turned around, and I took my first step"
+      },
+      {
+        "s": 81.39,
+        "e": 83.91,
+        "t": "I got shit to do, a new life to erect"
+      },
+      {
+        "s": 83.91,
+        "e": 89.28,
+        "t": "Miles turn into hours."
+      },
+      {
+        "s": 89.28,
+        "e": 92.51,
+        "t": "Hours turn into days."
+      },
+      {
+        "s": 92.51,
+        "e": 96.65,
+        "t": "You just keep moving."
+      },
+      {
+        "s": 96.65,
+        "e": 101.44,
+        "t": "Out in the open, putting those miles between"
+      },
+      {
+        "s": 101.44,
+        "e": 104.47,
+        "t": "Every brand new hour brings a brand new scene"
+      },
+      {
+        "s": 104.47,
+        "e": 108.41,
+        "t": "No destination, just more and more separation"
+      },
+      {
+        "s": 108.41,
+        "e": 113.88,
+        "t": "Acceleration plus elation leads to trepidation"
+      },
+      {
+        "s": 113.88,
+        "e": 115.65,
+        "t": "Fuck where I’m going,"
+      },
+      {
+        "s": 115.65,
+        "e": 118.81,
+        "t": "and fuck where I’m from, I travel emotionless"
+      },
+      {
+        "s": 118.81,
+        "e": 121.32,
+        "t": "travel bare, travel none"
+      },
+      {
+        "s": 121.32,
+        "e": 124.63,
+        "t": "Work my mental checklist, while the distance grow"
+      },
+      {
+        "s": 124.63,
+        "e": 127.35,
+        "t": "Way you now what's right what's wrong"
+      },
+      {
+        "s": 127.35,
+        "e": 130.34,
+        "t": "where the fuck to go, Good riddance to the care"
+      },
+      {
+        "s": 130.34,
+        "e": 133.04,
+        "t": "The poison in the debt,"
+      },
+      {
+        "s": 133.04,
+        "e": 135.53,
+        "t": "all the sabotage that caught me in the city's net"
+      },
+      {
+        "s": 135.53,
+        "e": 138.86,
+        "t": "Feels good to breathe norm, felt clean to cut the wire"
+      },
+      {
+        "s": 138.86,
+        "e": 142.34,
+        "t": "Walk away untouched from that bullshit fucking fire"
+      },
+      {
+        "s": 142.34,
+        "e": 145.45,
+        "t": "But the silence hittin hard, coin flipped on to its back"
+      },
+      {
+        "s": 145.45,
+        "e": 149.33,
+        "t": "Thinkin about who I had to leave behind on this trek"
+      },
+      {
+        "s": 149.33,
+        "e": 152.92,
+        "t": "Had to walk away without a warning or a word"
+      },
+      {
+        "s": 152.92,
+        "e": 156.44,
+        "t": "Don't want loved ones to hurt because the shit that occurred"
+      },
+      {
+        "s": 156.44,
+        "e": 160.01,
+        "t": "Ended my nightmare, now I carry brand new grief"
+      },
+      {
+        "s": 160.01,
+        "e": 163.53,
+        "t": "I wonder if this is all worth the price of the relief"
+      },
+      {
+        "s": 163.53,
+        "e": 167.33,
+        "t": "Quiet has an expiration date."
+      },
+      {
+        "s": 167.33,
+        "e": 170.36,
+        "t": "Fast forward twelve months, settled in the clear"
+      },
+      {
+        "s": 170.36,
+        "e": 173.84,
+        "t": "A new kind of calm, in a different hemisphere"
+      },
+      {
+        "s": 173.84,
+        "e": 177.3,
+        "t": "Turned out the gamble actually paid the full cost"
+      },
+      {
+        "s": 177.3,
+        "e": 180.95,
+        "t": "Mind finally quiet, bullshit memories lost"
+      },
+      {
+        "s": 180.95,
+        "e": 182.26,
+        "t": "Nerves stopped peeping"
+      },
+      {
+        "s": 182.26,
+        "e": 185.39,
+        "t": "My breathing got right, sleeping like a stone"
+      },
+      {
+        "s": 185.39,
+        "e": 188.75,
+        "t": "through the whole damn night, left the poison behind"
+      },
+      {
+        "s": 188.75,
+        "e": 192.12,
+        "t": "Now my wounds are closed, no more temptation"
+      },
+      {
+        "s": 192.12,
+        "e": 196.48,
+        "t": "bad habits disposed, no complaints in the mirror"
+      },
+      {
+        "s": 196.48,
+        "e": 200.75,
+        "t": "content with my space, living pretty good in this nameless place"
+      },
+      {
+        "s": 200.75,
+        "e": 205.86,
+        "t": "Still I said calm, looking from this porch, feeling something shifted"
+      },
+      {
+        "s": 205.86,
+        "e": 210.02,
+        "t": "burning till I'm scorched, the healing did its job, ran its course"
+      },
+      {
+        "s": 210.02,
+        "e": 215.39,
+        "t": "Had its run, comfort turns to thinking when the fixing is done, know it's time to move"
+      },
+      {
+        "s": 215.39,
+        "e": 219.04,
+        "t": "Know a change has to start, just staring at the road"
+      },
+      {
+        "s": 219.04,
+        "e": 221.73,
+        "t": "igniting my spark,"
+      },
+      {
+        "s": 221.73,
+        "e": 223.36,
+        "t": "Whatever comes next,"
+      },
+      {
+        "s": 223.36,
+        "e": 226.31,
+        "t": "at least I'm the one steering."
+      }
     ]
   },
   {
     "id": "not-a-good-day",
-    "num": "11",
+    "num": "10",
     "title": "Not a Good Day (Studio Lyrics)",
-    "subtitle": "Bonus Lyric Sheet \u2022 Beat Preview",
+    "subtitle": "Bonus Lyric Sheet • Beat Preview",
     "bpm": 88,
     "year": "2026",
     "audio": "",
     "cover": "cover.jpg",
-    "note": "Bonus Lyric Sheet \u2022 5:15 AM to midnight, matter-of-fact grit.",
+    "note": "Bonus Lyric Sheet • 5:15 AM to midnight, matter-of-fact grit.",
     "lyrics": [
       "[Instrumental Intro]",
       "[Verse 1, Male Spoken Word Rap]",
@@ -544,14 +3345,14 @@
   },
   {
     "id": "cashing-that-in",
-    "num": "12",
+    "num": "11",
     "title": "Cashing That In (Studio Lyrics)",
-    "subtitle": "Bonus Lyric Sheet \u2022 Beat Preview",
+    "subtitle": "Bonus Lyric Sheet • Beat Preview",
     "bpm": 88,
     "year": "2026",
     "audio": "",
     "cover": "cover.jpg",
-    "note": "Bonus Lyric Sheet \u2022 Cold surgical 3-verse battle closer.",
+    "note": "Bonus Lyric Sheet • Cold surgical 3-verse battle closer.",
     "lyrics": [
       "[Instrumental Intro]",
       "[Verse 1, Male Spoken Word Rap]",
