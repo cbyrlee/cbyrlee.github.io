@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>UNBROKEN_CHRIS | Built in the dark. Used in real life.</title>
-<meta name="description" content="Official music showcase for Unbroken_chris. Dark, grounded spoken-word rap — live sub-bass particle engine and interactive lyric theater.">
-<meta property="og:title" content="UNBROKEN_CHRIS — Official Music Showcase">
-<meta property="og:description" content="Built in the dark. Used in real life.">
+<title>UNBROKEN_CHRIS — CRACKED | Debut Album</title>
+<meta name="description" content="CRACKED — The 10-track debut album by Unbroken_chris. Cracked, never broken.">
+<meta property="og:title" content="UNBROKEN_CHRIS — CRACKED (Debut Album)">
+<meta property="og:description" content="Cracked, never broken. Stream the 10-track debut album with live sub-bass particles & Lyric Theater.">
 <meta property="og:image" content="https://cbyrlee.github.io/cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -251,27 +251,27 @@
   </header>
 
   <section class="hero">
-    <div class="hero-kicker">Official Artist Showcase</div>
-    <p class="hero-sub">Built in the dark. Used in real life.</p>
+    <div class="hero-kicker">Debut Album • CRACKED • 10 Tracks</div>
+    <p class="hero-sub">Cracked, never broken.</p>
     <div class="hero-cta-row">
-      <button class="btn-main" id="heroPlayBtn" onclick="togglePlay()">▶ Play Showcase</button>
+      <button class="btn-main" id="heroPlayBtn" onclick="togglePlay()">▶ Play Album</button>
       <button class="btn-outline" onclick="shareCurrentTrack()">Share Track Link</button>
     </div>
   </section>
 
   <section class="feature-card" id="featureCard">
-    <div class="cover-wrap"><img id="npCover" src="cover.jpg" alt="Unbroken_chris Artwork"></div>
+    <div class="cover-wrap"><img id="npCover" src="cover.jpg" alt="UNBROKEN_CHRIS — CRACKED Album Cover"></div>
     <div>
-      <div class="np-tag" id="npTag">Track 01 • Live Audio Engine</div>
-      <h1 class="np-title" id="npTitle">Not a Good Day</h1>
-      <p class="np-meta" id="npMeta">Story • 3 Verses • 48 Bars</p>
+      <div class="np-tag" id="npTag">CRACKED • Track 01</div>
+      <h1 class="np-title" id="npTitle">The Watcher</h1>
+      <p class="np-meta" id="npMeta">CRACKED • Master MP3</p>
       <p class="np-note" id="npNote"></p>
     </div>
   </section>
 
   <div class="sec-head">
-    <h2>Catalog</h2>
-    <span id="catalogCount">2 tracks</span>
+    <h2>CRACKED • Tracklist</h2>
+    <span id="catalogCount">10 tracks</span>
   </div>
   <div class="track-list" id="trackList"></div>
 
@@ -597,7 +597,7 @@ function selectTrack(idx, autoPlay=false) {
     }
     const bi = barCounter++;
     return `<div class="l-bar" data-bar="${bi}" onclick="jumpToBar(${bi})">${ln.replace(/</g,'&lt;')}</div>`;
-  }).join('') || '<div class="l-bar">Local MP3 loaded — tap Play to shatter the wordmark into live particles.</div>';
+  }).join('') || '<div class="l-bar" style="opacity:0.75; cursor:default;">Master MP3 playing — full synced lyrics for this track coming soon. Tap Play to watch the sub-bass particle visualizer.</div>';
 
   barElements = Array.from(container.querySelectorAll('.l-bar[data-bar]'));
   activeBarIdx = 0;
@@ -683,7 +683,7 @@ function togglePlay() {
 
 function syncPlayButtons() {
   document.getElementById('dockPlayBtn').textContent = isPlaying ? '❚❚ Pause' : '▶ Play';
-  document.getElementById('heroPlayBtn').textContent = isPlaying ? '❚❚ Pause Visualizer' : '▶ Play Showcase';
+  document.getElementById('heroPlayBtn').textContent = isPlaying ? '❚❚ Pause Album' : '▶ Play Album';
 }
 
 function prevTrack() {
