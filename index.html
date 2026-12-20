@@ -1,1471 +1,783 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Christopher Unbroken | Personal Command Center</title>
-  <meta name="description" content="A personal dashboard for prompts, music ideas, launch links, current experiments, and the projects worth returning to.">
-  <meta property="og:title" content="Christopher Unbroken | Personal Command Center">
-  <meta property="og:description" content="Prompt lab, launcher hub, project notes, and the weekly creative stack.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://cbyrlee.github.io">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Christopher Unbroken | Personal Command Center">
-  <meta name="twitter:description" content="Prompt lab, launcher hub, project notes, and the weekly creative stack.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Cormorant+Garamond:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #090909;
-      --bg-elevated: #12100f;
-      --panel: rgba(22, 18, 16, 0.9);
-      --panel-strong: rgba(29, 23, 20, 0.95);
-      --line: rgba(228, 152, 84, 0.18);
-      --line-strong: rgba(228, 152, 84, 0.34);
-      --text: #f6efe7;
-      --muted: #bca896;
-      --soft: #8f7e70;
-      --accent: #e49854;
-      --accent-strong: #ffbc74;
-      --accent-deep: #a95c28;
-      --success: #8cad83;
-      --danger: #c27767;
-      --shadow: 0 28px 70px rgba(0, 0, 0, 0.4);
-      --radius-xl: 32px;
-      --radius-lg: 22px;
-      --radius-md: 16px;
-      --radius-sm: 12px;
-      --font-display: "Oswald", sans-serif;
-      --font-serif: "Cormorant Garamond", serif;
-      --font-body: "IBM Plex Sans", sans-serif;
-      --content-width: min(1200px, calc(100vw - 40px));
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      color-scheme: dark;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      color: var(--text);
-      font-family: var(--font-body);
-      background:
-        radial-gradient(circle at top left, rgba(228, 152, 84, 0.18), transparent 28%),
-        radial-gradient(circle at top right, rgba(160, 84, 39, 0.16), transparent 24%),
-        linear-gradient(180deg, #070707 0%, #0d0b0a 55%, #090909 100%);
-      overflow-x: hidden;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      opacity: 0.26;
-      background-image:
-        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-        radial-gradient(circle at center, rgba(255, 255, 255, 0.08) 0.8px, transparent 0.8px);
-      background-size: 56px 56px, 56px 56px, 8px 8px;
-      mix-blend-mode: screen;
-      z-index: -1;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button,
-    input,
-    textarea {
-      font: inherit;
-    }
-
-    .site-shell {
-      width: var(--content-width);
-      margin: 0 auto;
-      padding-bottom: 64px;
-    }
-
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      backdrop-filter: blur(20px);
-      background: rgba(9, 9, 9, 0.72);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
-    }
-
-    .topbar-inner {
-      width: var(--content-width);
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      padding: 18px 0;
-    }
-
-    .brand {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .brand-mark {
-      font-family: var(--font-display);
-      font-size: 1.6rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      line-height: 1;
-    }
-
-    .brand-note {
-      color: var(--soft);
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      gap: 26px;
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
-
-    .nav a {
-      position: relative;
-      padding-bottom: 4px;
-    }
-
-    .nav a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 1px;
-      background: var(--accent);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 180ms ease;
-    }
-
-    .nav a:hover::after,
-    .nav a:focus-visible::after {
-      transform: scaleX(1);
-    }
-
-    .hero {
-      padding: 72px 0 36px;
-      display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(340px, 0.9fr);
-      gap: 28px;
-      align-items: stretch;
-    }
-
-    .hero-copy,
-    .hero-board,
-    .panel,
-    .lab-shell,
-    .projects-shell,
-    .week-strip {
-      background: linear-gradient(180deg, rgba(28, 21, 18, 0.78), rgba(14, 12, 11, 0.95));
-      border: 1px solid rgba(255, 255, 255, 0.05);
-      box-shadow: var(--shadow);
-    }
-
-    .hero-copy {
-      padding: 44px;
-      border-radius: var(--radius-xl);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-copy::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(115deg, rgba(228, 152, 84, 0.14), transparent 40%),
-        radial-gradient(circle at bottom left, rgba(255, 188, 116, 0.08), transparent 28%);
-      pointer-events: none;
-    }
-
-    h1,
-    h2,
-    h3 {
-      margin: 0;
-      font-weight: 500;
-    }
-
-    .hero-title {
-      font-family: var(--font-display);
-      font-size: clamp(3.2rem, 8vw, 5.6rem);
-      line-height: 0.92;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      max-width: 10ch;
-    }
-
-    .hero-title em {
-      font-family: var(--font-serif);
-      text-transform: none;
-      font-style: italic;
-      font-size: 0.9em;
-      color: var(--accent-strong);
-    }
-
-    .hero-summary {
-      max-width: 62ch;
-      margin: 22px 0 28px;
-      color: var(--muted);
-      line-height: 1.8;
-      font-size: 1rem;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 36px;
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-height: 48px;
-      padding: 0 22px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      font-size: 0.86rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
-    }
-
-    .button:hover,
-    .button:focus-visible {
-      transform: translateY(-2px);
-    }
-
-    a:focus-visible,
-    button:focus-visible,
-    input:focus-visible,
-    textarea:focus-visible {
-      outline: 2px solid var(--accent-strong);
-      outline-offset: 3px;
-    }
-
-    .button-primary {
-      color: #140f0a;
-      background: linear-gradient(135deg, var(--accent-strong), var(--accent));
-      box-shadow: 0 12px 26px rgba(228, 152, 84, 0.28);
-    }
-
-    .button-secondary {
-      color: var(--muted);
-      border-color: rgba(228, 152, 84, 0.24);
-      background: rgba(255, 255, 255, 0.02);
-    }
-
-    .hero-mini-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    .mini-card {
-      padding: 16px 18px;
-      border-radius: var(--radius-md);
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.04);
-    }
-
-    .mini-label {
-      display: block;
-      color: var(--soft);
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 8px;
-    }
-
-    .mini-value {
-      font-size: 0.95rem;
-      line-height: 1.55;
-      color: var(--text);
-    }
-
-    .hero-board {
-      padding: 24px;
-      border-radius: var(--radius-xl);
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .board-module {
-      min-height: 180px;
-      padding: 18px;
-      border-radius: 20px;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .module-title {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      align-items: center;
-      color: var(--text);
-      font-size: 0.9rem;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-
-    .module-meta {
-      color: var(--soft);
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    .focus-item,
-    .watch-item,
-    .launch-item {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      align-items: flex-start;
-      padding-top: 10px;
-      border-top: 1px solid rgba(255, 255, 255, 0.05);
-    }
-
-    .focus-item:first-of-type,
-    .watch-item:first-of-type,
-    .launch-item:first-of-type {
-      border-top: 0;
-      padding-top: 0;
-    }
-
-    .stack-title {
-      font-size: 0.96rem;
-      color: var(--text);
-      margin-bottom: 6px;
-    }
-
-    .stack-note {
-      color: var(--muted);
-      font-size: 0.86rem;
-      line-height: 1.55;
-    }
-
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.72rem;
-      color: var(--soft);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      white-space: nowrap;
-    }
-
-    .status::before {
-      content: "";
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 0 5px rgba(228, 152, 84, 0.11);
-    }
-
-    .status-green::before {
-      background: var(--success);
-      box-shadow: 0 0 0 5px rgba(140, 173, 131, 0.12);
-    }
-
-    .status-red::before {
-      background: var(--danger);
-      box-shadow: 0 0 0 5px rgba(194, 119, 103, 0.12);
-    }
-
-    .section {
-      padding-top: 52px;
-    }
-
-    .section-heading {
-      display: grid;
-      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
-      gap: 24px;
-      align-items: end;
-      margin-bottom: 24px;
-    }
-
-    .section-title {
-      font-family: var(--font-display);
-      font-size: clamp(2.3rem, 5vw, 3.8rem);
-      line-height: 0.95;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .section-title em {
-      font-family: var(--font-serif);
-      text-transform: none;
-      font-style: italic;
-      color: var(--accent-strong);
-    }
-
-    .section-copy {
-      color: var(--muted);
-      line-height: 1.8;
-      margin: 0;
-      max-width: 58ch;
-    }
-
-    .lab-shell {
-      border-radius: var(--radius-xl);
-      padding: 28px;
-      display: grid;
-      grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr);
-      gap: 20px;
-    }
-
-    .lab-builder {
-      display: grid;
-      gap: 18px;
-    }
-
-    .input-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .field {
-      display: grid;
-      gap: 10px;
-    }
-
-    .field-full {
-      grid-column: 1 / -1;
-    }
-
-    .field label {
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--soft);
-    }
-
-    .field textarea,
-    .field input {
-      width: 100%;
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      background: rgba(0, 0, 0, 0.24);
-      color: var(--text);
-      border-radius: var(--radius-md);
-      padding: 16px 16px 15px;
-      line-height: 1.6;
-      min-height: 56px;
-      resize: vertical;
-    }
-
-    .field textarea {
-      min-height: 120px;
-    }
-
-    .chip-set {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .chip {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px 14px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      color: var(--muted);
-      cursor: pointer;
-      font-size: 0.8rem;
-      letter-spacing: 0.04em;
-      transition: border-color 180ms ease, color 180ms ease, transform 180ms ease, background 180ms ease;
-    }
-
-    .chip.active,
-    .chip:hover,
-    .chip:focus-visible {
-      color: var(--text);
-      background: rgba(228, 152, 84, 0.1);
-      border-color: rgba(228, 152, 84, 0.35);
-      transform: translateY(-1px);
-    }
-
-    .lab-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .output-tabs {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .tab {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 42px;
-      padding: 0 16px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.05);
-      color: var(--muted);
-      cursor: pointer;
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    .tab.active {
-      color: #140f0a;
-      background: linear-gradient(135deg, var(--accent-strong), var(--accent));
-      border-color: transparent;
-    }
-
-    .output-card {
-      min-height: 250px;
-      padding: 22px;
-      border-radius: 20px;
-      background: rgba(0, 0, 0, 0.25);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      display: grid;
-      gap: 16px;
-    }
-
-    .output-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .output-title {
-      font-size: 0.95rem;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-
-    .copy-note {
-      color: var(--soft);
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
-    .copy-note[data-state="success"] {
-      color: var(--success);
-    }
-
-    .copy-note[data-state="error"] {
-      color: var(--danger);
-    }
-
-    .output-box {
-      margin: 0;
-      white-space: pre-wrap;
-      line-height: 1.8;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .lab-sidebar {
-      display: grid;
-      gap: 16px;
-    }
-
-    .side-card {
-      padding: 20px;
-      border-radius: 20px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.05);
-      display: grid;
-      gap: 14px;
-    }
-
-    .side-title {
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--soft);
-    }
-
-    .side-lines {
-      display: grid;
-      gap: 10px;
-      color: var(--text);
-    }
-
-    .side-lines p {
-      margin: 0;
-      line-height: 1.6;
-    }
-
-    .projects-shell {
-      border-radius: var(--radius-xl);
-      padding: 28px;
-      display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-      gap: 20px;
-    }
-
-    .stack-panel {
-      display: grid;
-      gap: 18px;
-    }
-
-    .panel {
-      padding: 22px;
-      border-radius: 20px;
-    }
-
-    .panel-title-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 12px;
-      margin-bottom: 18px;
-    }
-
-    .panel-title {
-      font-size: 1.15rem;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
-    .panel-caption {
-      color: var(--soft);
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    .launcher-category {
-      display: grid;
-      gap: 12px;
-    }
-
-    .category-label {
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent-strong);
-    }
-
-    .launcher-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    .launcher-card,
-    .project-card {
-      padding: 16px;
-      border-radius: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      background: rgba(255, 255, 255, 0.03);
-      display: grid;
-      gap: 8px;
-    }
-
-    .launcher-card:hover,
-    .project-card:hover {
-      border-color: var(--line-strong);
-      transform: translateY(-2px);
-    }
-
-    .launcher-card {
-      transition: border-color 180ms ease, transform 180ms ease;
-    }
-
-    .project-stack {
-      display: grid;
-      gap: 12px;
-    }
-
-    .link-title {
-      display: flex;
-      justify-content: space-between;
-      gap: 10px;
-      align-items: baseline;
-      font-size: 0.96rem;
-      color: var(--text);
-    }
-
-    .link-kind {
-      font-size: 0.72rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--soft);
-    }
-
-    .link-note {
-      color: var(--muted);
-      font-size: 0.86rem;
-      line-height: 1.55;
-      margin: 0;
-    }
-
-    .week-strip {
-      margin-top: 20px;
-      border-radius: 22px;
-      padding: 20px 22px;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    .week-cell {
-      padding: 14px;
-      border-radius: 16px;
-      background: rgba(255, 255, 255, 0.025);
-      border: 1px solid rgba(255, 255, 255, 0.045);
-    }
-
-    .week-label {
-      display: block;
-      margin-bottom: 8px;
-      color: var(--soft);
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    .week-copy {
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.6;
-      font-size: 0.86rem;
-    }
-
-    footer {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      align-items: flex-end;
-      margin-top: 48px;
-      padding-top: 28px;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
-      color: var(--soft);
-      font-size: 0.85rem;
-    }
-
-    .footer-wordmark {
-      font-family: var(--font-display);
-      text-transform: uppercase;
-      font-size: 1.4rem;
-      letter-spacing: 0.08em;
-      color: var(--text);
-      margin-bottom: 6px;
-    }
-
-    .screen-reader-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
-    @media (max-width: 1080px) {
-      .hero,
-      .section-heading,
-      .lab-shell,
-      .projects-shell {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-board {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 780px) {
-      .topbar-inner,
-      .hero-copy,
-      .hero-board,
-      .lab-shell,
-      .projects-shell,
-      .week-strip {
-        width: 100%;
-      }
-
-      .nav {
-        width: 100%;
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px 16px;
-        font-size: 0.8rem;
-      }
-
-      .nav a {
-        padding-bottom: 6px;
-      }
-
-      .topbar-inner {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      .brand-mark {
-        font-size: 1.3rem;
-      }
-
-      .brand-note {
-        font-size: 0.7rem;
-        line-height: 1.4;
-      }
-
-      .hero {
-        padding-top: 48px;
-      }
-
-      .hero-copy,
-      .hero-board,
-      .lab-shell,
-      .projects-shell {
-        padding: 20px;
-      }
-
-      .hero-mini-grid,
-      .hero-board,
-      .input-grid,
-      .launcher-grid,
-      .week-strip {
-        grid-template-columns: 1fr;
-      }
-
-      .button {
-        width: 100%;
-      }
-
-      footer {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>UNBROKEN_CHRIS | Built in the dark. Used in real life.</title>
+<meta name="description" content="Official music showcase for Unbroken_chris. Dark, grounded spoken-word rap — live sub-bass particle engine and interactive lyric theater.">
+<meta property="og:title" content="UNBROKEN_CHRIS — Official Music Showcase">
+<meta property="og:description" content="Built in the dark. Used in real life.">
+<meta property="og:image" content="https://cbyrlee.github.io/cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #070809;
+    --surface: #101215;
+    --surface2: #171a1f;
+    --border: rgba(255,255,255,0.09);
+    --gold: #c8a055;
+    --gold-dim: rgba(200,160,85,0.16);
+    --crimson: #9e2a2b;
+    --text: #f2efe9;
+    --muted: #8b8f97;
+    --bass: 0;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.48; overflow-x: hidden;
+  }
+  body { padding-bottom: 112px; }
+
+  /* Full-screen living particle canvas behind the hero */
+  #particleCanvas {
+    position: fixed; inset: 0; width: 100vw; height: 100vh;
+    z-index: 0; pointer-events: none;
+  }
+
+  /* Subtle dark film grain overlay */
+  .grain {
+    position: fixed; inset: 0; z-index: 1; pointer-events: none; opacity: 0.04;
+    background-image: radial-gradient(rgba(255,255,255,0.6) 1px, transparent 0);
+    background-size: 3px 3px;
+  }
+
+  .shell {
+    position: relative; z-index: 2;
+    max-width: 760px; margin: 0 auto; padding: 0 16px;
+  }
+
+  /* Top minimal bar */
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 0 12px; border-bottom: 1px solid var(--border);
+  }
+  .mark {
+    font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 0.92rem;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--text);
+  }
+  .mark span { color: var(--gold); }
+  .top-actions { display: flex; gap: 7px; align-items: center; }
+  .pill-btn {
+    background: rgba(16,18,21,0.82); color: var(--muted); border: 1px solid var(--border);
+    border-radius: 999px; padding: 6px 11px; font-size: 0.72rem; font-weight: 600;
+    cursor: pointer; backdrop-filter: blur(8px); transition: all .18s;
+  }
+  .pill-btn.on, .pill-btn:hover { color: var(--gold); border-color: var(--gold); }
+
+  /* Hero living stage (leaves space for particle wordmark) */
+  .hero {
+    min-height: 270px; display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 150px 0 26px; text-align: center;
+  }
+  .hero-kicker {
+    font-family: 'Oswald', sans-serif; font-size: 0.72rem; letter-spacing: 0.24em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 6px;
+  }
+  .hero-sub {
+    font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.55rem;
+    font-style: italic; font-weight: 500; margin: 0 0 14px; color: var(--text);
+    text-shadow: 0 2px 24px rgba(0,0,0,0.9);
+    transform: scale(calc(1 + var(--bass) * 0.025));
+    transition: transform 0.06s linear;
+  }
+  .hero-cta-row {
+    display: flex; gap: 9px; justify-content: center; flex-wrap: wrap;
+  }
+  .btn-main {
+    background: var(--gold); color: #0c0b09; border: none; border-radius: 999px;
+    padding: 11px 22px; font-family: 'Oswald', sans-serif; font-size: 0.88rem;
+    font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+    box-shadow: 0 8px 30px rgba(200,160,85,0.22); transition: transform .15s;
+  }
+  .btn-main:active { transform: scale(0.97); }
+  .btn-outline {
+    background: rgba(16,18,21,0.8); color: var(--text); border: 1px solid var(--border);
+    border-radius: 999px; padding: 11px 18px; font-family: 'Oswald', sans-serif;
+    font-size: 0.84rem; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase;
+    cursor: pointer; backdrop-filter: blur(10px);
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* Now Playing feature card */
+  .feature-card {
+    display: grid; grid-template-columns: 118px 1fr; gap: 14px; align-items: center;
+    background: rgba(16,18,21,0.88); border: 1px solid var(--border);
+    border-radius: 16px; padding: 14px; margin-bottom: 16px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 0 calc(var(--bass) * 32px) rgba(200,160,85, calc(var(--bass) * 0.25));
+  }
+  @media (max-width: 480px) {
+    .feature-card { grid-template-columns: 92px 1fr; gap: 12px; padding: 12px; }
+  }
+  .cover-wrap {
+    width: 100%; aspect-ratio: 1/1; border-radius: 11px; overflow: hidden;
+    border: 1px solid rgba(200,160,85,0.3); background: #0c0d10;
+  }
+  .cover-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .np-tag {
+    font-family: 'Oswald', sans-serif; font-size: 0.68rem; letter-spacing: 0.18em;
+    color: var(--gold); text-transform: uppercase; margin-bottom: 3px;
+  }
+  .np-title {
+    font-family: 'Oswald', sans-serif; font-size: 1.45rem; font-weight: 600;
+    letter-spacing: 0.03em; margin: 0 0 4px; text-transform: uppercase;
+  }
+  .np-meta { font-size: 0.78rem; color: var(--muted); margin: 0 0 8px; }
+  .np-note { font-size: 0.82rem; color: #cbc7bf; margin: 0; }
+
+  /* Section header */
+  .sec-head {
+    display: flex; align-items: center; justify-content: space-between;
+    margin: 20px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border);
+  }
+  .sec-head h2 {
+    margin: 0; font-family: 'Oswald', sans-serif; font-size: 0.86rem;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold);
+  }
+  .sec-head span { font-size: 0.74rem; color: var(--muted); }
+
+  /* Tracklist */
+  .track-list { display: grid; gap: 8px; margin-bottom: 18px; }
+  .track-row {
+    display: grid; grid-template-columns: 32px 1fr auto; gap: 10px; align-items: center;
+    background: rgba(16,18,21,0.84); border: 1px solid var(--border);
+    border-radius: 13px; padding: 11px 13px; cursor: pointer;
+    backdrop-filter: blur(10px); transition: border-color .16s, background .16s;
+  }
+  .track-row.active {
+    border-color: var(--gold); background: rgba(200,160,85,0.09);
+  }
+  .t-num {
+    font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: var(--muted); font-weight: 600;
+  }
+  .track-row.active .t-num { color: var(--gold); }
+  .t-title { font-weight: 600; font-size: 0.94rem; }
+  .t-sub { font-size: 0.74rem; color: var(--muted); }
+  .t-badge {
+    font-family: 'Oswald', sans-serif; font-size: 0.68rem; letter-spacing: 0.1em;
+    text-transform: uppercase; padding: 4px 9px; border-radius: 999px;
+    border: 1px solid var(--border); color: var(--muted);
+  }
+  .track-row.active .t-badge { border-color: var(--gold); color: var(--gold); }
+
+  /* Spotlight Lyric Theater */
+  .lyric-theater {
+    background: rgba(12,14,17,0.9); border: 1px solid var(--border);
+    border-radius: 16px; padding: 16px 15px; backdrop-filter: blur(14px);
+  }
+  .lyric-controls {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    margin-bottom: 12px; flex-wrap: wrap;
+  }
+  .lyric-hint { font-size: 0.73rem; color: var(--muted); }
+  .lyric-lines { display: flex; flex-direction: column; gap: 6px; }
+  .l-tag {
+    font-family: 'Oswald', sans-serif; font-size: 0.7rem; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--gold); margin-top: 12px; opacity: 0.75;
+  }
+  .l-bar {
+    font-size: 0.96rem; line-height: 1.5; padding: 5px 9px; border-radius: 8px;
+    cursor: pointer; transition: opacity .22s, color .22s, background .22s, transform .18s;
+    border-left: 2px solid transparent;
+  }
+  /* Spotlight mode dims inactive bars so the active bar locks focus */
+  .lyric-theater.spotlight .l-bar { opacity: 0.28; }
+  .lyric-theater.spotlight .l-bar.near { opacity: 0.56; }
+  .lyric-theater.spotlight .l-bar.active {
+    opacity: 1; color: #ffffff; background: rgba(200,160,85,0.12);
+    border-left-color: var(--gold); transform: translateX(3px); font-weight: 500;
+  }
+  .lyric-theater:not(.spotlight) .l-bar.active {
+    color: var(--gold); border-left-color: var(--gold); background: rgba(200,160,85,0.08);
+  }
+
+  /* Persistent Bottom Studio Player */
+  .player-dock {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+    background: rgba(9,10,12,0.95); border-top: 1px solid var(--border);
+    backdrop-filter: blur(16px); padding: 9px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+  .dock-inner { max-width: 760px; margin: 0 auto; }
+  .scrub-wrap {
+    width: 100%; height: 6px; background: rgba(255,255,255,0.12);
+    border-radius: 999px; cursor: pointer; margin-bottom: 8px; overflow: hidden;
+  }
+  .scrub-fill {
+    height: 100%; width: 0%; background: linear-gradient(90deg, var(--crimson), var(--gold));
+    transition: width 0.1s linear;
+  }
+  .dock-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .dock-info { min-width: 0; flex: 1; }
+  .dock-title {
+    font-family: 'Oswald', sans-serif; font-size: 0.9rem; letter-spacing: 0.06em;
+    text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .dock-time { font-size: 0.72rem; color: var(--muted); }
+  .dock-btns { display: flex; align-items: center; gap: 7px; }
+  .ctrl-btn {
+    background: var(--surface2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 999px; height: 38px; min-width: 38px; padding: 0 12px;
+    font-size: 0.82rem; font-weight: 700; cursor: pointer;
+  }
+  .ctrl-btn.play {
+    background: var(--gold); color: #0b0a08; border-color: var(--gold);
+    padding: 0 18px; font-family: 'Oswald', sans-serif; letter-spacing: 0.1em; text-transform: uppercase;
+  }
+  .toast {
+    position: fixed; top: 18px; left: 50%; transform: translateX(-50%);
+    background: var(--gold); color: #0c0b09; font-weight: 700; font-size: 0.78rem;
+    padding: 8px 14px; border-radius: 999px; display: none; z-index: 99; white-space: nowrap;
+  }
+  #localFileInput { display: none; }
+</style>
 </head>
 <body>
+<canvas id="particleCanvas"></canvas>
+<div class="grain"></div>
+
+<div class="shell">
   <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <span class="brand-mark">Christopher Unbroken</span>
-        <span class="brand-note">Personal command center for music, prompts, VR, and experiments</span>
-      </div>
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="#dashboard">Dashboard</a>
-        <a href="#prompt-lab">Prompt Lab</a>
-        <a href="#launchers">Launchers</a>
-        <a href="#projects">Projects</a>
-      </nav>
+    <div class="mark">UNBROKEN<span>_CHRIS</span></div>
+    <div class="top-actions">
+      <button class="pill-btn on" id="hapticBtn" onclick="toggleHaptics()">Haptics: ON</button>
+      <button class="pill-btn" onclick="document.getElementById('localFileInput').click()">+ Test Local MP3</button>
     </div>
   </header>
 
-  <main class="site-shell">
-    <section class="hero" id="dashboard">
-      <article class="hero-copy">
-        <h1 class="hero-title">Built in the dark. <em>Used in real life.</em></h1>
-        <p class="hero-summary">
-          This is the home base for everything worth keeping open: lyric prompt work, music experiments,
-          VR rabbit holes, tool links, and the projects that still feel alive enough to come back to.
-        </p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#prompt-lab">Open Prompt Lab</a>
-          <a class="button button-secondary" href="#launchers">See Launcher Hub</a>
-        </div>
+  <section class="hero">
+    <div class="hero-kicker">Official Artist Showcase</div>
+    <p class="hero-sub">Built in the dark. Used in real life.</p>
+    <div class="hero-cta-row">
+      <button class="btn-main" id="heroPlayBtn" onclick="togglePlay()">▶ Play Showcase</button>
+      <button class="btn-outline" onclick="shareCurrentTrack()">Share Track Link</button>
+    </div>
+  </section>
 
-        <div class="hero-mini-grid">
-          <div class="mini-card">
-            <span class="mini-label">What This Is</span>
-            <div class="mini-value">A dashboard for ideas, tools, prompts, and experiments that actually matter.</div>
-          </div>
-          <div class="mini-card">
-            <span class="mini-label">Best Use</span>
-            <div class="mini-value">Jump in, build a sharper prompt, open the right link, keep moving.</div>
-          </div>
-          <div class="mini-card">
-            <span class="mini-label">Current Bias</span>
-            <div class="mini-value">Grounded rap writing, usable AI tools, and VR stuff worth paying attention to.</div>
-          </div>
-        </div>
-      </article>
+  <section class="feature-card" id="featureCard">
+    <div class="cover-wrap"><img id="npCover" src="cover.jpg" alt="Unbroken_chris Artwork"></div>
+    <div>
+      <div class="np-tag" id="npTag">Track 01 • Live Audio Engine</div>
+      <h1 class="np-title" id="npTitle">Not a Good Day</h1>
+      <p class="np-meta" id="npMeta">Story • 3 Verses • 48 Bars</p>
+      <p class="np-note" id="npNote"></p>
+    </div>
+  </section>
 
-      <aside class="hero-board" aria-label="Command center overview">
-        <section class="board-module">
-          <div class="module-title">
-            <span>Current Focus</span>
-            <span class="module-meta">This week</span>
-          </div>
-          <div class="focus-item">
-            <div>
-              <div class="stack-title">Pressure-heavy rap concepts</div>
-              <p class="stack-note">Long bars, believable details, fewer pretty abstractions.</p>
-            </div>
-            <span class="status status-green">Active</span>
-          </div>
-          <div class="focus-item">
-            <div>
-              <div class="stack-title">PCVR watchlist</div>
-              <p class="stack-note">Keeping tabs on launches that feel like more than downgraded ports.</p>
-            </div>
-            <span class="status">Watching</span>
-          </div>
-        </section>
+  <div class="sec-head">
+    <h2>Catalog</h2>
+    <span id="catalogCount">2 tracks</span>
+  </div>
+  <div class="track-list" id="trackList"></div>
 
-        <section class="board-module">
-          <div class="module-title">
-            <span>Prompt Deck</span>
-            <span class="module-meta">Working language</span>
-          </div>
-          <div class="focus-item">
-            <div>
-              <div class="stack-title">Keepers</div>
-              <p class="stack-note">Real details. No fake-deep filler. Contradiction beats polish.</p>
-            </div>
-          </div>
-          <div class="focus-item">
-            <div>
-              <div class="stack-title">Avoid</div>
-              <p class="stack-note">Generic struggle imagery, empty “pain” talk, and AI perfume writing.</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="board-module">
-          <div class="module-title">
-            <span>Quick Launch</span>
-            <span class="module-meta">Curated links</span>
-          </div>
-          <div class="launch-item">
-            <div>
-              <div class="stack-title">cbyrlee.github.io</div>
-              <p class="stack-note">This repo now has a real job instead of sitting as a teaser page.</p>
-            </div>
-            <span class="status status-green">Live</span>
-          </div>
-          <div class="launch-item">
-            <div>
-              <div class="stack-title">Music Visualizer</div>
-              <p class="stack-note">Still the kind of side project worth opening back up.</p>
-            </div>
-            <span class="status">Repo</span>
-          </div>
-        </section>
-
-        <section class="board-module">
-          <div class="module-title">
-            <span>VR Watchlist</span>
-            <span class="module-meta">Worth tracking</span>
-          </div>
-          <div class="watch-item">
-            <div>
-              <div class="stack-title">Secret of the Mimic VR</div>
-              <p class="stack-note">Internet says the VR version has more life than the flatscreen talk did.</p>
-            </div>
-          </div>
-          <div class="watch-item">
-            <div>
-              <div class="stack-title">FlatOut 4 VR / PCVR talkers</div>
-              <p class="stack-note">Watching for anything that feels like genuine momentum on PCVR again.</p>
-            </div>
-          </div>
-        </section>
-      </aside>
-    </section>
-
-    <section class="section" id="prompt-lab">
-      <div class="section-heading">
-        <h2 class="section-title">Lyric prompt <em>lab</em></h2>
-        <p class="section-copy">
-          Build prompts around lived details instead of vague mood words. This first version keeps it simple:
-          shape the idea, set the pressure, tell the model what not to do, and generate three useful prompt passes.
-        </p>
+  <div class="sec-head">
+    <h2>Lyric Theater</h2>
+    <span id="audioSourceLabel">Built-In Dark Sub-Bass Beat</span>
+  </div>
+  <section class="lyric-theater spotlight" id="lyricTheater">
+    <div class="lyric-controls">
+      <span class="lyric-hint">Tap any bar to focus or run it back with context</span>
+      <div style="display:flex; gap:6px;">
+        <button class="pill-btn on" id="spotBtn" onclick="toggleSpotlight()">Spotlight: ON</button>
+        <button class="pill-btn" onclick="copyCurrentLyrics()">Copy Lyrics</button>
       </div>
+    </div>
+    <div class="lyric-lines" id="lyricLines"></div>
+  </section>
+</div>
 
-      <div class="lab-shell">
-        <div class="lab-builder">
-          <div class="input-grid">
-            <div class="field">
-              <label for="concept">Concept</label>
-              <textarea id="concept">A dead-serious narrator trying to hold it together while the room keeps reminding him what he lost.</textarea>
-            </div>
-            <div class="field">
-              <label for="real-details">Real Details</label>
-              <textarea id="real-details">A cheap fan clicking in the corner. Text notifications ignored. Half-finished cup on the desk. Streetlights bleeding through blinds.</textarea>
-            </div>
-            <div class="field">
-              <label for="tone">Tone</label>
-              <input id="tone" type="text" value="Cold, pressure-heavy, believable, direct">
-            </div>
-            <div class="field">
-              <label for="beat">Beat Vibe</label>
-              <input id="beat" type="text" value="Dark keys, slow knock, minor-key tension, late-night pacing">
-            </div>
-            <div class="field field-full">
-              <label for="avoid">Avoid</label>
-              <textarea id="avoid">Fake-deep pain talk, overblown metaphors, motivational cliches, pretty abstract filler, or neat little life lessons at the end.</textarea>
-            </div>
-          </div>
-
-          <div class="field">
-            <label>Direction Toggles</label>
-            <div class="chip-set" id="chipSet">
-              <button class="chip active" type="button" data-chip="No Hook" aria-pressed="true">No Hook</button>
-              <button class="chip active" type="button" data-chip="Pressure" aria-pressed="true">Pressure</button>
-              <button class="chip" type="button" data-chip="Reflective" aria-pressed="false">Reflective</button>
-              <button class="chip active" type="button" data-chip="Cold" aria-pressed="true">Cold</button>
-              <button class="chip" type="button" data-chip="Street-Level" aria-pressed="false">Street-Level</button>
-              <button class="chip active" type="button" data-chip="Raw" aria-pressed="true">Raw</button>
-            </div>
-          </div>
-
-          <div class="lab-actions">
-            <button class="button button-primary" type="button" id="generatePrompts">Generate Prompts</button>
-            <button class="button button-secondary" type="button" id="remixPrompts">Remix Tone</button>
-          </div>
-
-          <div class="output-tabs" role="tablist" aria-label="Prompt output tabs">
-            <button class="tab active" type="button" id="tab-generator" data-output="generator" role="tab" aria-controls="prompt-output-panel" aria-selected="true" tabindex="0">Generator Prompt</button>
-            <button class="tab" type="button" id="tab-revision" data-output="revision" role="tab" aria-controls="prompt-output-panel" aria-selected="false" tabindex="-1">Revision Prompt</button>
-            <button class="tab" type="button" id="tab-cleanup" data-output="cleanup" role="tab" aria-controls="prompt-output-panel" aria-selected="false" tabindex="-1">Anti-Slop Pass</button>
-          </div>
-
-          <article class="output-card" id="prompt-output-panel" role="tabpanel" aria-labelledby="tab-generator">
-            <div class="output-head">
-              <div class="output-title" id="outputTitle">Generator Prompt</div>
-              <div class="copy-note" id="copyNote" data-state="idle" aria-live="polite">Ready to copy</div>
-            </div>
-            <pre class="output-box" id="outputBox"></pre>
-            <button class="button button-secondary" type="button" id="copyOutput">Copy Current Output</button>
-          </article>
-        </div>
-
-        <aside class="lab-sidebar">
-          <section class="side-card">
-            <div class="side-title">Keeper Rules</div>
-            <div class="side-lines">
-              <p>Use objects and situations, not floating emotions.</p>
-              <p>Let contradiction do work. A tough line should still leak vulnerability somewhere.</p>
-              <p>Make bars sayable. If it sounds written instead of lived, cut it.</p>
-            </div>
-          </section>
-          <section class="side-card">
-            <div class="side-title">Revision Notes</div>
-            <div class="side-lines">
-              <p>"Less grand statement, more small room detail."</p>
-              <p>"Give me one image I can actually see, not just mood."</p>
-              <p>"Strip any line that sounds like it wants applause."</p>
-            </div>
-          </section>
-          <section class="side-card">
-            <div class="side-title">Current Template Bias</div>
-            <div class="side-lines">
-              <p>Long bars over catchy hooks.</p>
-              <p>Pressure and realism over polished branding language.</p>
-              <p>Prompts built for refining, not blindly trusting first output.</p>
-            </div>
-          </section>
-        </aside>
+<div class="player-dock">
+  <div class="dock-inner">
+    <div class="scrub-wrap" onclick="scrubTo(event)">
+      <div class="scrub-fill" id="scrubFill"></div>
+    </div>
+    <div class="dock-row">
+      <div class="dock-info">
+        <div class="dock-title" id="dockTitle">Not a Good Day</div>
+        <div class="dock-time" id="dockTime">0:00 / 2:10 • Tap Play to shatter the wordmark</div>
       </div>
-    </section>
-
-    <section class="section" id="launchers">
-      <div class="section-heading">
-        <h2 class="section-title">Launcher hub + <em>projects</em></h2>
-        <p class="section-copy">
-          GitHub Pages cannot launch local Windows apps directly, but it can still be a solid control board.
-          This section turns the site into a practical jump point for the links, repos, and experiments worth keeping close.
-        </p>
+      <div class="dock-btns">
+        <button class="ctrl-btn" onclick="prevTrack()">⏮</button>
+        <button class="ctrl-btn play" id="dockPlayBtn" onclick="togglePlay()">▶ Play</button>
+        <button class="ctrl-btn" onclick="nextTrack()">⏭</button>
       </div>
+    </div>
+  </div>
+</div>
 
-      <div class="projects-shell">
-        <div class="stack-panel">
-          <section class="panel">
-            <div class="panel-title-row">
-              <div class="panel-title">Launcher Hub</div>
-              <div class="panel-caption">Useful, not decorative</div>
-            </div>
+<input type="file" id="localFileInput" accept="audio/*" multiple>
+<audio id="audioEl" crossorigin="anonymous"></audio>
+<div class="toast" id="toast"></div>
 
-            <div class="launcher-category">
-              <div class="category-label">Music Tools</div>
-              <div class="launcher-grid">
-                <a class="launcher-card" href="https://suno.com" target="_blank" rel="noreferrer">
-                  <div class="link-title"><span>Suno</span><span class="link-kind">web</span></div>
-                  <p class="link-note">Quick access for music generation and idea testing when a rough concept needs momentum.</p>
-                </a>
-                <a class="launcher-card" href="https://github.com/cbyrlee/Music-Visualizer" target="_blank" rel="noreferrer">
-                  <div class="link-title"><span>Music Visualizer</span><span class="link-kind">repo</span></div>
-                  <p class="link-note">A better hobby candidate than letting another visual experiment die in the weeds.</p>
-                </a>
-              </div>
-            </div>
+<script>
+// ================= STATE =================
+let tracks = [];
+let currentIdx = 0;
+let isPlaying = false;
+let hapticsOn = true;
+let spotlightOn = true;
+let activeBarIdx = 0;
+let barElements = [];
+let usingSynthBeat = true;
 
-            <div class="launcher-category">
-              <div class="category-label">AI Workbench</div>
-              <div class="launcher-grid">
-                <a class="launcher-card" href="https://chatgpt.com" target="_blank" rel="noreferrer">
-                  <div class="link-title"><span>ChatGPT</span><span class="link-kind">active</span></div>
-                  <p class="link-note">The place for refining prompts, pressure-testing ideas, and keeping projects moving.</p>
-                </a>
-                <a class="launcher-card" href="https://www.perplexity.ai" target="_blank" rel="noreferrer">
-                  <div class="link-title"><span>Perplexity</span><span class="link-kind">web</span></div>
-                  <p class="link-note">Good first-pass research or rough lyric generation before the cleanup pass starts.</p>
-                </a>
-              </div>
-            </div>
+// Audio engine (supports BOTH real MP3s & built-in dark sub-bass beat preview)
+const audioEl = document.getElementById('audioEl');
+let audioCtx = null, analyser = null, freqData = null, mediaSrc = null;
+let synthTimer = null, synthStep = 0, synthElapsed = 0, synthDuration = 132;
+let lastHapticMs = 0;
 
-            <div class="launcher-category">
-              <div class="category-label">VR / Media</div>
-              <div class="launcher-grid">
-                <a class="launcher-card" href="https://www.uploadvr.com" target="_blank" rel="noreferrer">
-                  <div class="link-title"><span>UploadVR</span><span class="link-kind">watch</span></div>
-                  <p class="link-note">Fast check on whether PCVR has anything real happening instead of more throwaway ports.</p>
-                </a>
-                <a class="launcher-card" href="https://steamdb.info/upcoming/" target="_blank" rel="noreferrer">
-                  <div class="link-title"><span>SteamDB Upcoming</span><span class="link-kind">tracking</span></div>
-                  <p class="link-note">Useful when you just want the release reality instead of a hype cycle.</p>
-                </a>
-              </div>
-            </div>
+// ================= LIVING PARTICLE ENGINE (Codex + Perplexity + Music-Visualizer) =================
+const canvas = document.getElementById('particleCanvas');
+const ctx = canvas.getContext('2d');
+let particles = [];
+let W = 0, H = 0;
+const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-            <div class="launcher-category">
-              <div class="category-label">Utility</div>
-              <div class="launcher-grid">
-                <a class="launcher-card" href="https://github.com/cbyrlee/neon-command-center" target="_blank" rel="noreferrer">
-                  <div class="link-title"><span>Neon Command Center</span><span class="link-kind">nightly</span></div>
-                  <p class="link-note">A reminder that your own dashboards are probably the most fun lane to keep building.</p>
-                </a>
-                <a class="launcher-card" href="https://github.com/cbyrlee/Radarr" target="_blank" rel="noreferrer">
-                  <div class="link-title"><span>Radarr Fork</span><span class="link-kind">parked</span></div>
-                  <p class="link-note">Still there if you want a more system-heavy project to tinker with later.</p>
-                </a>
-              </div>
-            </div>
-          </section>
-        </div>
+function resizeCanvas() {
+  W = canvas.width = window.innerWidth;
+  H = canvas.height = window.innerHeight;
+  buildWordmarkParticles();
+}
 
-        <div class="stack-panel" id="projects">
-          <section class="panel">
-            <div class="panel-title-row">
-              <div class="panel-title">Projects</div>
-              <div class="panel-caption">Honest status only</div>
-            </div>
+function buildWordmarkParticles() {
+  const off = document.createElement('canvas');
+  const octx = off.getContext('2d');
+  off.width = W;
+  off.height = Math.min(H, 320);
 
-            <div class="project-stack">
-              <article class="project-card">
-                <div class="link-title">
-                  <span>Prompt Lab</span>
-                  <span class="status status-green">Working again</span>
-                </div>
-                <p class="link-note">Worth returning to because it fits how you already think and actually gives this site a job.</p>
-              </article>
-              <article class="project-card">
-                <div class="link-title">
-                  <span>cbyrlee.github.io</span>
-                  <span class="status status-green">Active</span>
-                </div>
-                <p class="link-note">No longer a teaser page. Now a home base for tools, prompts, and the week’s focus.</p>
-              </article>
-              <article class="project-card">
-                <div class="link-title">
-                  <span>Beat Experiments</span>
-                  <span class="status">Worth returning to</span>
-                </div>
-                <p class="link-note">Strong lane if the goal stays immediate audio and honest workflow, not DAW rabbit holes.</p>
-              </article>
-              <article class="project-card">
-                <div class="link-title">
-                  <span>Visualizer Tests</span>
-                  <span class="status">Not dead</span>
-                </div>
-                <p class="link-note">Still one of the more natural hobby lanes because it mixes technical play with obvious payoff.</p>
-              </article>
-              <article class="project-card">
-                <div class="link-title">
-                  <span>VR Notes</span>
-                  <span class="status">Ongoing</span>
-                </div>
-                <p class="link-note">Useful if it stays blunt: what looks good, what launches in VR, what is actually worth time.</p>
-              </article>
-            </div>
-          </section>
-        </div>
-      </div>
+  octx.clearRect(0, 0, off.width, off.height);
+  octx.fillStyle = '#ffffff';
+  octx.textAlign = 'center';
+  octx.textBaseline = 'middle';
 
-      <div class="week-strip">
-        <div class="week-cell">
-          <span class="week-label">Current Rotation</span>
-          <p class="week-copy">Prompt tuning, darker rap concepts, and site work that feels personal instead of polished-for-show.</p>
-        </div>
-        <div class="week-cell">
-          <span class="week-label">Worth Checking</span>
-          <p class="week-copy">PCVR launches with real chatter, not just recycled Quest-port expectations.</p>
-        </div>
-        <div class="week-cell">
-          <span class="week-label">Low-Energy Move</span>
-          <p class="week-copy">Use the lab, copy a better prompt, and keep momentum instead of staring at an empty textbox.</p>
-        </div>
-        <div class="week-cell">
-          <span class="week-label">Site Direction</span>
-          <p class="week-copy">Command center first. Marketing voice dead. Useful and revisitable beats “professional” every time.</p>
-        </div>
-      </div>
-    </section>
+  const fSize = Math.max(36, Math.min(82, Math.floor(W * 0.115)));
+  octx.font = `700 ${fSize}px "Oswald", Impact, sans-serif`;
+  octx.fillText('UNBROKEN_CHRIS', off.width / 2, Math.min(138, off.height * 0.5));
 
-    <footer>
+  const img = octx.getImageData(0, 0, off.width, off.height).data;
+  const step = W < 520 ? 4 : 5;
+  const pts = [];
+  for (let y = 0; y < off.height; y += step) {
+    for (let x = 0; x < off.width; x += step) {
+      if (img[(y * off.width + x) * 4 + 3] > 128) {
+        pts.push({ x, y: y + 48 });
+      }
+    }
+  }
+  // Keep particle count smooth on mobile (~650-900)
+  const maxP = W < 520 ? 680 : 950;
+  const stride = Math.max(1, Math.floor(pts.length / maxP));
+  const next = [];
+  for (let i = 0; i < pts.length; i += stride) {
+    const p = pts[i];
+    const isGold = Math.random() < 0.24;
+    next.push({
+      tx: p.x, ty: p.y,
+      x: p.x + (Math.random() - 0.5) * 40,
+      y: p.y + (Math.random() - 0.5) * 40,
+      vx: (Math.random() - 0.5) * 1.4,
+      vy: (Math.random() - 0.5) * 1.4,
+      size: isGold ? (1.4 + Math.random() * 1.4) : (1.1 + Math.random() * 1.3),
+      gold: isGold,
+      angle: Math.random() * Math.PI * 2,
+      radius: 40 + Math.random() * Math.min(W, H) * 0.42
+    });
+  }
+  particles = next;
+}
+
+function getBassEnergy() {
+  if (!analyser || !freqData || !isPlaying) return 0;
+  analyser.getByteFrequencyData(freqData);
+  // Sub-bass & kick range (bins 0..7)
+  let sum = 0;
+  for (let i = 0; i < 8; i++) sum += freqData[i];
+  return Math.min(1, (sum / (8 * 255)) * 1.35);
+}
+
+function animateParticles() {
+  requestAnimationFrame(animateParticles);
+  ctx.fillStyle = isPlaying ? 'rgba(7, 8, 9, 0.22)' : 'rgba(7, 8, 9, 0.32)';
+  ctx.fillRect(0, 0, W, H);
+
+  const bass = getBassEnergy();
+  document.documentElement.style.setProperty('--bass', bass.toFixed(3));
+
+  // Gemini Sub-Bass Haptic Kick on mobile
+  if (isPlaying && hapticsOn && bass > 0.72 && navigator.vibrate) {
+    const now = performance.now();
+    if (now - lastHapticMs > 280) {
+      lastHapticMs = now;
+      try { navigator.vibrate(16); } catch (e) {}
+    }
+  }
+
+  const cx = W / 2;
+  const cy = Math.min(H * 0.32, 220);
+
+  for (let i = 0; i < particles.length; i++) {
+    const p = particles[i];
+    if (isPlaying && !reducedMotion) {
+      // Shatter wordmark into bass-reactive orbiting charcoal & gold storm
+      p.angle += 0.004 + bass * 0.028;
+      const spread = p.radius * (0.72 + bass * 0.65);
+      const goalX = cx + Math.cos(p.angle) * spread;
+      const goalY = cy + Math.sin(p.angle) * spread * 0.62;
+      p.vx += (goalX - p.x) * 0.015;
+      p.vy += (goalY - p.y) * 0.015;
+      if (bass > 0.55) {
+        const dx = p.x - cx, dy = p.y - cy;
+        const d = Math.hypot(dx, dy) || 1;
+        p.vx += (dx / d) * bass * 2.2;
+        p.vy += (dy / d) * bass * 2.2;
+      }
+      p.vx *= 0.88;
+      p.vy *= 0.88;
+      p.x += p.vx;
+      p.y += p.vy;
+    } else {
+      // Reassemble cleanly into UNBROKEN_CHRIS wordmark
+      p.vx += (p.tx - p.x) * 0.09;
+      p.vy += (p.ty - p.y) * 0.09;
+      p.vx *= 0.76;
+      p.vy *= 0.76;
+      p.x += p.vx;
+      p.y += p.vy;
+    }
+
+    const alpha = p.gold ? (0.45 + bass * 0.55) : (isPlaying ? (0.28 + bass * 0.45) : 0.78);
+    ctx.fillStyle = p.gold
+      ? `rgba(200, 160, 85, ${alpha})`
+      : `rgba(225, 222, 215, ${alpha})`;
+    ctx.fillRect(p.x, p.y, p.size + bass * 1.1, p.size + bass * 1.1);
+  }
+}
+
+// ================= AUDIO ENGINE (MP3 + BUILT-IN DARK BASS/DRUMS PREVIEW) =================
+function ensureAudioCtx() {
+  if (!audioCtx) {
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    analyser = audioCtx.createAnalyser();
+    analyser.fftSize = 256;
+    freqData = new Uint8Array(analyser.frequencyBinCount);
+    analyser.connect(audioCtx.destination);
+  }
+  if (audioCtx.state === 'suspended') audioCtx.resume();
+}
+
+function playSynthKick(time) {
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.type = 'sine';
+  osc.frequency.setValueAtTime(118, time);
+  osc.frequency.exponentialRampToValueAtTime(36, time + 0.14);
+  gain.gain.setValueAtTime(0.85, time);
+  gain.gain.exponentialRampToValueAtTime(0.001, time + 0.42);
+  osc.connect(gain); gain.connect(analyser);
+  osc.start(time); osc.stop(time + 0.44);
+}
+
+function playSynthSnare(time) {
+  const buf = audioCtx.createBuffer(1, audioCtx.sampleRate * 0.14, audioCtx.sampleRate);
+  const data = buf.getChannelData(0);
+  for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (audioCtx.sampleRate * 0.04));
+  const noise = audioCtx.createBufferSource();
+  noise.buffer = buf;
+  const flt = audioCtx.createBiquadFilter();
+  flt.type = 'bandpass'; flt.frequency.value = 1400;
+  const gain = audioCtx.createGain();
+  gain.gain.setValueAtTime(0.32, time);
+  gain.gain.exponentialRampToValueAtTime(0.001, time + 0.14);
+  noise.connect(flt); flt.connect(gain); gain.connect(analyser);
+  noise.start(time);
+}
+
+function playSynthHat(time, accent) {
+  const buf = audioCtx.createBuffer(1, audioCtx.sampleRate * 0.04, audioCtx.sampleRate);
+  const data = buf.getChannelData(0);
+  for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (audioCtx.sampleRate * 0.01));
+  const noise = audioCtx.createBufferSource();
+  noise.buffer = buf;
+  const flt = audioCtx.createBiquadFilter();
+  flt.type = 'highpass'; flt.frequency.value = 6500;
+  const gain = audioCtx.createGain();
+  gain.gain.setValueAtTime(accent ? 0.12 : 0.06, time);
+  gain.gain.exponentialRampToValueAtTime(0.001, time + 0.04);
+  noise.connect(flt); flt.connect(gain); gain.connect(analyser);
+  noise.start(time);
+}
+
+function startSynthLoop() {
+  stopSynthLoop();
+  const bpm = (tracks[currentIdx] && tracks[currentIdx].bpm) || 86;
+  const stepMs = (60000 / bpm) / 2; // 8th-note dark boom-bap groove
+  const patternKick = [1,0,0,1, 0,0,1,0, 1,0,0,0, 0,1,0,0];
+  const patternSnare = [0,0,1,0, 0,0,1,0, 0,0,1,0, 0,0,1,0];
+  synthTimer = setInterval(() => {
+    if (!isPlaying || !usingSynthBeat) return;
+    const t = audioCtx.currentTime;
+    const s = synthStep % 16;
+    if (patternKick[s]) playSynthKick(t);
+    if (patternSnare[s]) playSynthSnare(t);
+    playSynthHat(t, s % 2 === 0);
+    synthStep++;
+    synthElapsed = Math.min(synthDuration, synthElapsed + stepMs / 1000);
+    updateProgressUI(synthElapsed, synthDuration);
+    if (synthElapsed >= synthDuration) {
+      synthElapsed = 0;
+    }
+  }, stepMs);
+}
+
+function stopSynthLoop() {
+  if (synthTimer) { clearInterval(synthTimer); synthTimer = null; }
+}
+
+function connectMediaEl() {
+  ensureAudioCtx();
+  if (!mediaSrc) {
+    mediaSrc = audioCtx.createMediaElementSource(audioEl);
+    mediaSrc.connect(analyser);
+  }
+}
+
+// ================= TRACKS & LYRICS =================
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.style.display = 'block';
+  setTimeout(() => t.style.display = 'none', 2200);
+}
+
+function fmtTime(sec) {
+  if (!isFinite(sec) || sec < 0) return '0:00';
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return `${m}:${s < 10 ? '0' : ''}${s}`;
+}
+
+function renderCatalog() {
+  document.getElementById('catalogCount').textContent = `${tracks.length} track${tracks.length === 1 ? '' : 's'}`;
+  document.getElementById('trackList').innerHTML = tracks.map((tr, i) => `
+    <div class="track-row ${i === currentIdx ? 'active' : ''}" onclick="selectTrack(${i}, true)">
+      <div class="t-num">${tr.num || String(i+1).padStart(2,'0')}</div>
       <div>
-        <div class="footer-wordmark">Christopher Unbroken</div>
-        <div>A personal lab for music prompts, useful links, and the projects still worth waking back up.</div>
+        <div class="t-title">${tr.title}</div>
+        <div class="t-sub">${tr.subtitle || 'Unbroken_chris'}</div>
       </div>
-      <div>Built to be used, not just launched.</div>
-    </footer>
-  </main>
+      <span class="t-badge">${tr.audio ? 'MP3' : 'Beat Mode'}</span>
+    </div>
+  `).join('');
+}
 
-  <script>
-    const storageKey = "cbyrlee-command-center-state-v1";
-    const defaultState = {
-      concept: document.getElementById("concept").value,
-      tone: document.getElementById("tone").value,
-      beat: document.getElementById("beat").value,
-      realDetails: document.getElementById("real-details").value,
-      avoid: document.getElementById("avoid").value
-    };
+function selectTrack(idx, autoPlay=false) {
+  currentIdx = idx;
+  const tr = tracks[idx];
+  if (!tr) return;
 
-    const conceptInput = document.getElementById("concept");
-    const toneInput = document.getElementById("tone");
-    const beatInput = document.getElementById("beat");
-    const realDetailsInput = document.getElementById("real-details");
-    const avoidInput = document.getElementById("avoid");
-    const outputBox = document.getElementById("outputBox");
-    const outputTitle = document.getElementById("outputTitle");
-    const copyNote = document.getElementById("copyNote");
-    const outputPanel = document.getElementById("prompt-output-panel");
-    const chips = Array.from(document.querySelectorAll(".chip"));
-    const tabs = Array.from(document.querySelectorAll(".tab"));
-    let currentOutput = "generator";
-    let outputs = {};
+  document.getElementById('npTag').textContent = `Track ${tr.num || idx+1} • ${tr.audio ? 'Master MP3' : 'Built-In Bass & Drums Preview'}`;
+  document.getElementById('npTitle').textContent = tr.title;
+  document.getElementById('npMeta').textContent = `${tr.subtitle || ''} • ${tr.year || '2026'}`;
+  document.getElementById('npNote').textContent = tr.note || '';
+  document.getElementById('npCover').src = tr.cover || 'cover.jpg';
+  document.getElementById('dockTitle').textContent = tr.title;
+  document.getElementById('audioSourceLabel').textContent = tr.audio ? 'Master MP3 Stream' : 'Built-In Dark Sub-Bass Beat';
 
-    function saveState() {
-      const state = {
-        concept: conceptInput.value,
-        tone: toneInput.value,
-        beat: beatInput.value,
-        realDetails: realDetailsInput.value,
-        avoid: avoidInput.value,
-        chips: selectedChips(),
-        currentOutput
-      };
-
-      localStorage.setItem(storageKey, JSON.stringify(state));
+  // Render Lyric Theater
+  const container = document.getElementById('lyricLines');
+  barElements = [];
+  let barCounter = 0;
+  container.innerHTML = (tr.lyrics || []).map(ln => {
+    if (ln.startsWith('[') && ln.endsWith(']')) {
+      return `<div class="l-tag">${ln.replace(/[\[\]]/g, '')}</div>`;
     }
+    const bi = barCounter++;
+    return `<div class="l-bar" data-bar="${bi}" onclick="jumpToBar(${bi})">${ln.replace(/</g,'&lt;')}</div>`;
+  }).join('') || '<div class="l-bar">Local MP3 loaded — tap Play to shatter the wordmark into live particles.</div>';
 
-    function setCopyNote(message, state = "idle") {
-      copyNote.textContent = message;
-      copyNote.dataset.state = state;
-    }
+  barElements = Array.from(container.querySelectorAll('.l-bar[data-bar]'));
+  activeBarIdx = 0;
+  highlightBar(0, false);
 
-    function fallbackCopyText(text) {
-      const helper = document.createElement("textarea");
-      helper.value = text;
-      helper.setAttribute("readonly", "");
-      helper.style.position = "absolute";
-      helper.style.left = "-9999px";
-      document.body.appendChild(helper);
-      helper.select();
-      const didCopy = document.execCommand("copy");
-      document.body.removeChild(helper);
-      return didCopy;
-    }
+  stopSynthLoop();
+  audioEl.pause();
+  synthElapsed = 0;
 
-    function selectOutputText() {
-      const selection = window.getSelection();
-      const range = document.createRange();
-      range.selectNodeContents(outputBox);
-      selection.removeAllRanges();
-      selection.addRange(range);
-    }
+  if (tr.audio) {
+    usingSynthBeat = false;
+    audioEl.src = tr.audio;
+  } else {
+    usingSynthBeat = true;
+    audioEl.removeAttribute('src');
+    synthDuration = Math.max(90, barElements.length * 2.75);
+  }
+  renderCatalog();
+  updateProgressUI(0, usingSynthBeat ? synthDuration : (audioEl.duration || 132));
+  if (autoPlay) startPlayback();
+}
 
-    function selectedChips() {
-      return chips.filter((chip) => chip.classList.contains("active")).map((chip) => chip.dataset.chip);
-    }
+function highlightBar(idx, scrollInto=false) {
+  if (!barElements.length) return;
+  activeBarIdx = Math.max(0, Math.min(barElements.length - 1, idx));
+  barElements.forEach((el, i) => {
+    el.classList.toggle('active', i === activeBarIdx);
+    el.classList.toggle('near', Math.abs(i - activeBarIdx) === 1);
+  });
+  if (scrollInto && barElements[activeBarIdx]) {
+    barElements[activeBarIdx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
 
-    function syncChipState() {
-      chips.forEach((chip) => {
-        const isActive = chip.classList.contains("active");
-        chip.setAttribute("aria-pressed", String(isActive));
-      });
-    }
+// Codex "Run It Back": tap any bar to jump with 1-bar context when playing
+function jumpToBar(barIdx) {
+  highlightBar(barIdx, false);
+  const contextIdx = Math.max(0, barIdx - 1);
+  const ratio = barElements.length > 1 ? contextIdx / barElements.length : 0;
+  if (usingSynthBeat) {
+    synthElapsed = ratio * synthDuration;
+    updateProgressUI(synthElapsed, synthDuration);
+  } else if (isFinite(audioEl.duration) && audioEl.duration > 0) {
+    audioEl.currentTime = ratio * audioEl.duration;
+  }
+  if (!isPlaying) startPlayback();
+  showToast(`Focused Bar #${barIdx + 1}`);
+}
 
-    function restoreState() {
-      const saved = localStorage.getItem(storageKey);
+function updateProgressUI(cur, dur) {
+  const pct = dur > 0 ? Math.min(100, (cur / dur) * 100) : 0;
+  document.getElementById('scrubFill').style.width = pct + '%';
+  document.getElementById('dockTime').textContent = `${fmtTime(cur)} / ${fmtTime(dur)}`;
+  if (isPlaying && barElements.length > 1 && dur > 0) {
+    const estIdx = Math.min(barElements.length - 1, Math.floor((cur / dur) * barElements.length));
+    if (estIdx !== activeBarIdx) highlightBar(estIdx, false);
+  }
+}
 
-      if (!saved) {
-        syncChipState();
-        return;
-      }
+function startPlayback() {
+  ensureAudioCtx();
+  isPlaying = true;
+  syncPlayButtons();
+  if (usingSynthBeat) {
+    startSynthLoop();
+  } else {
+    connectMediaEl();
+    audioEl.play().catch(() => {});
+  }
+}
 
-      try {
-        const state = JSON.parse(saved);
-        conceptInput.value = state.concept || defaultState.concept;
-        toneInput.value = state.tone || defaultState.tone;
-        beatInput.value = state.beat || defaultState.beat;
-        realDetailsInput.value = state.realDetails || defaultState.realDetails;
-        avoidInput.value = state.avoid || defaultState.avoid;
+function pausePlayback() {
+  isPlaying = false;
+  syncPlayButtons();
+  stopSynthLoop();
+  audioEl.pause();
+}
 
-        const savedChips = new Set(Array.isArray(state.chips) ? state.chips : selectedChips());
-        chips.forEach((chip) => {
-          chip.classList.toggle("active", savedChips.has(chip.dataset.chip));
-        });
+function togglePlay() {
+  if (isPlaying) pausePlayback();
+  else startPlayback();
+}
 
-        currentOutput = state.currentOutput || currentOutput;
-      } catch (error) {
-        localStorage.removeItem(storageKey);
-      }
+function syncPlayButtons() {
+  document.getElementById('dockPlayBtn').textContent = isPlaying ? '❚❚ Pause' : '▶ Play';
+  document.getElementById('heroPlayBtn').textContent = isPlaying ? '❚❚ Pause Visualizer' : '▶ Play Showcase';
+}
 
-      syncChipState();
-    }
+function prevTrack() {
+  selectTrack((currentIdx - 1 + tracks.length) % tracks.length, isPlaying);
+}
 
-    function buildPromptSet(remixMode = false) {
-      const concept = conceptInput.value.trim() || defaultState.concept;
-      const tone = toneInput.value.trim() || defaultState.tone;
-      const beat = beatInput.value.trim() || defaultState.beat;
-      const realDetails = realDetailsInput.value.trim() || defaultState.realDetails;
-      const avoid = avoidInput.value.trim() || defaultState.avoid;
-      const directions = selectedChips();
-      const rotation = remixMode
-        ? "Push the contrast harder. Sharpen the details. Let the lines sound more lived-in and less composed."
-        : "Keep the voice grounded, direct, and sayable. Let the writing sound like someone in a room, not someone giving a TED talk about pain.";
+function nextTrack() {
+  selectTrack((currentIdx + 1) % tracks.length, isPlaying);
+}
 
-      outputs = {
-        generator: `Write a rap song prompt with these constraints:\n\nConcept: ${concept}\nTone: ${tone}\nBeat vibe: ${beat}\nDirection toggles: ${directions.join(", ")}\nReal details to include: ${realDetails}\nThings to avoid: ${avoid}\n\nStructure guidance:\n- Default to long bars with dense internal rhyme.\n- ${directions.includes("No Hook") ? "No hook unless absolutely necessary." : "Hook can exist, but keep it restrained."}\n- Use concrete objects, rooms, gestures, and timing.\n- Keep the narrator dead serious and believable.\n- ${rotation}\n\nReturn a full prompt I can paste into another model, not the lyrics themselves.`,
-        revision: `Take an existing draft and revise it under these rules:\n\n- Preserve the core idea: ${concept}\n- Strengthen the tone: ${tone}\n- Keep the beat lane in mind: ${beat}\n- Lean into: ${directions.join(", ")}\n- Add or sharpen these details: ${realDetails}\n- Cut anything that sounds like this: ${avoid}\n\nRevision priorities:\n1. Replace generic pain language with visible room-level details.\n2. Make the lines more sayable and less written-for-admiration.\n3. Keep the strongest contradiction alive inside the narrator.\n4. Strip any fake-deep closer or neat life lesson.\n\nReturn the revised text plus a short note on what got sharper.`,
-        cleanup: `Do an anti-slop cleanup pass on a rap draft.\n\nUse this checklist:\n- Remove vague mood talk that is not attached to a physical detail.\n- Remove over-pretty metaphors and soft inspirational filler.\n- Remove any line that sounds like it wants applause.\n- Keep the emotional lane: ${tone}\n- Keep these details alive: ${realDetails}\n- Make it fit this beat world: ${beat}\n- Make it obey these direction flags: ${directions.join(", ")}\n- Avoid ending up with: ${avoid}\n\nReturn:\n1. The cleaned version.\n2. A bullet list of lines or ideas that still feel fake or weak.\n3. One suggestion for making the song even more believable.`
-      };
-    }
+function scrubTo(e) {
+  const rect = e.currentTarget.getBoundingClientRect();
+  const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+  if (usingSynthBeat) {
+    synthElapsed = ratio * synthDuration;
+    updateProgressUI(synthElapsed, synthDuration);
+  } else if (isFinite(audioEl.duration) && audioEl.duration > 0) {
+    audioEl.currentTime = ratio * audioEl.duration;
+  }
+}
 
-    function renderOutput(name) {
-      currentOutput = name;
-      const titles = {
-        generator: "Generator Prompt",
-        revision: "Revision Prompt",
-        cleanup: "Anti-Slop Pass"
-      };
+function toggleHaptics() {
+  hapticsOn = !hapticsOn;
+  const b = document.getElementById('hapticBtn');
+  b.textContent = hapticsOn ? 'Haptics: ON' : 'Haptics: OFF';
+  b.classList.toggle('on', hapticsOn);
+}
 
-      outputTitle.textContent = titles[name];
-      outputBox.textContent = outputs[name] || "";
-      outputPanel.setAttribute("aria-labelledby", `tab-${name}`);
-      setCopyNote("Ready to copy");
+function toggleSpotlight() {
+  spotlightOn = !spotlightOn;
+  document.getElementById('lyricTheater').classList.toggle('spotlight', spotlightOn);
+  const b = document.getElementById('spotBtn');
+  b.textContent = spotlightOn ? 'Spotlight: ON' : 'Full Read';
+  b.classList.toggle('on', spotlightOn);
+}
 
-      tabs.forEach((tab) => {
-        const isActive = tab.dataset.output === name;
-        tab.classList.toggle("active", isActive);
-        tab.setAttribute("aria-selected", String(isActive));
-        tab.tabIndex = isActive ? 0 : -1;
-      });
+function copyCurrentLyrics() {
+  const tr = tracks[currentIdx];
+  if (!tr || !tr.lyrics) return;
+  const txt = tr.lyrics.join('\n');
+  navigator.clipboard?.writeText(txt).then(() => showToast('Lyrics copied!')).catch(() => showToast('Select lyrics to copy'));
+}
 
-      saveState();
-    }
+function shareCurrentTrack() {
+  const tr = tracks[currentIdx];
+  const url = `${location.origin}${location.pathname}#${tr ? tr.id : ''}`;
+  if (navigator.share) {
+    navigator.share({ title: `Unbroken_chris — ${tr.title}`, url }).catch(() => {});
+  } else {
+    navigator.clipboard?.writeText(url).then(() => showToast('Track link copied!')).catch(() => {});
+  }
+}
 
-    chips.forEach((chip) => {
-      chip.addEventListener("click", () => {
-        chip.classList.toggle("active");
-        syncChipState();
-        saveState();
-      });
+// Local MP3 instant test loader (salvaged from Music-Visualizer)
+document.getElementById('localFileInput').addEventListener('change', (e) => {
+  const files = Array.from(e.target.files || []);
+  if (!files.length) return;
+  files.forEach(f => {
+    const url = URL.createObjectURL(f);
+    const cleanName = f.name.replace(/\.[^/.]+$/, '').replace(/[_-]+/g, ' ');
+    tracks.unshift({
+      id: 'local-' + Date.now(),
+      num: '★',
+      title: cleanName,
+      subtitle: 'Local MP3 • Instant Studio Test',
+      year: '2026',
+      audio: url,
+      cover: 'cover.jpg',
+      note: 'Playing straight from your phone through the Unbroken_chris live sub-bass engine.',
+      lyrics: []
     });
+  });
+  selectTrack(0, true);
+  showToast(`Loaded ${files.length} local MP3(s)!`);
+});
 
-    tabs.forEach((tab) => {
-      tab.addEventListener("click", () => renderOutput(tab.dataset.output));
-      tab.addEventListener("keydown", (event) => {
-        const currentIndex = tabs.indexOf(tab);
+audioEl.addEventListener('timeupdate', () => {
+  if (!usingSynthBeat) updateProgressUI(audioEl.currentTime, audioEl.duration || 0);
+});
+audioEl.addEventListener('ended', () => nextTrack());
 
-        if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") {
-          return;
-        }
+// ================= INIT =================
+window.addEventListener('resize', resizeCanvas);
+resizeCanvas();
+animateParticles();
 
-        event.preventDefault();
-        const direction = event.key === "ArrowRight" ? 1 : -1;
-        const nextIndex = (currentIndex + direction + tabs.length) % tabs.length;
-        const nextTab = tabs[nextIndex];
-        nextTab.focus();
-        renderOutput(nextTab.dataset.output);
-      });
-    });
-
-    [conceptInput, toneInput, beatInput, realDetailsInput, avoidInput].forEach((input) => {
-      input.addEventListener("input", saveState);
-    });
-
-    document.getElementById("generatePrompts").addEventListener("click", () => {
-      buildPromptSet(false);
-      renderOutput(currentOutput);
-    });
-
-    document.getElementById("remixPrompts").addEventListener("click", () => {
-      buildPromptSet(true);
-      renderOutput(currentOutput);
-      setCopyNote("Remixed", "success");
-    });
-
-    document.getElementById("copyOutput").addEventListener("click", async () => {
-      const text = outputs[currentOutput] || "";
-
-      try {
-        await navigator.clipboard.writeText(text);
-        setCopyNote("Copied", "success");
-      } catch (error) {
-        if (fallbackCopyText(text)) {
-          setCopyNote("Copied", "success");
-          return;
-        }
-
-        selectOutputText();
-        setCopyNote("Select text and copy", "error");
-      }
-    });
-
-    restoreState();
-    buildPromptSet(false);
-    renderOutput(currentOutput);
-  </script>
+fetch('tracks.json')
+  .then(r => r.json())
+  .then(data => {
+    tracks = data || [];
+    const hash = location.hash.replace('#', '').trim();
+    const startIdx = Math.max(0, tracks.findIndex(t => t.id === hash));
+    selectTrack(startIdx, false);
+  });
+</script>
 </body>
 </html>
